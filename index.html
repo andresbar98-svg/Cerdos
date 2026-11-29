@@ -348,15 +348,6 @@ input[readonly]{opacity:.7}
 .ycard .ydel{flex:0 0 auto;background:transparent;border:1px solid #ff6fa5;color:#ff6fa5;border-radius:6px;padding:10px 16px;font-size:13px;font-weight:600}
 .ycard .ydel:active{background:rgba(255,111,165,.12)}
 .nuevo-btn{margin:0 0 14px;font-size:16px;padding:15px}
-.inv-fin{padding:4px 12px}.inv-mini{padding:10px 0;border-bottom:1px solid var(--line)}.inv-mini:last-child{border-bottom:0}
-.im-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
-.im-t{flex:1 1 200px;min-width:0;font-size:13.5px;line-height:1.35;overflow-wrap:anywhere}
-.im-b{display:flex;gap:6px;flex:0 0 auto}.im-b .sm{padding:7px 10px;font-size:12.5px;white-space:nowrap}
-.im-cuerpo{margin-top:10px}
-#ecRowSac{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}#ecRowSac>div{min-width:0}#ecRowSac label{margin:0 0 4px}
-#ecRowSac select{font-size:13px;padding:11px 2px 11px 8px;text-overflow:ellipsis}#ecRowSac input[type=date]{font-size:14px;padding:11px 6px}
-.acts2 .sm.del{color:#ff8a80;border-color:#6b2a2a;background:#3a1a1a}
-.pv-botonera{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.pv-botonera .nuevo-btn{margin:0;padding:14px 6px;font-size:14.5px;line-height:1.2;min-width:0}
 .btn.verde{background:#22e06b;color:#06210f;border:0;box-shadow:0 0 14px rgba(34,224,107,.25)}
 .lc{border-left:4px solid #22e06b}
 .lc .acts2{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}.lc .acts2 .sm{flex:1;padding:9px 6px;font-size:12.5px;white-space:nowrap}
@@ -513,25 +504,8 @@ nav button,.navback,#btnProy,header button{position:relative;z-index:1000;pointe
 .dchips{display:flex;flex-wrap:wrap;gap:6px;padding:0 10px 10px}.dchips button{background:var(--s2);border:1px solid var(--line);color:var(--tx);border-radius:20px;padding:7px 11px;font-size:12.5px;font-weight:600}
 .d-bal{border-top:5px solid #7fd1a0}.d-inv{border-top:5px solid #e8a07a}.d-ven{border-top:5px solid #f0c36a}.d-ceb{border-top:5px solid #8fb7ff}
 /* ===== Historial de gastos (👁️) ===== */
-.d-inv,.d-ven{position:relative}.d-inv .dtop{padding-right:46px}.d-ven .dtop{padding-right:46px}
+.d-inv{position:relative}.d-inv .dtop{padding-right:46px}
 .deye{position:absolute;top:10px;right:38px;width:42px;height:42px;display:flex;align-items:center;justify-content:center;font-size:20px;line-height:1;background:rgba(255,255,255,.08);border:1px solid var(--line);border-radius:12px;color:var(--tx);cursor:pointer;z-index:2;padding:0}.deye:active{background:rgba(255,255,255,.16)}
-.d-inv .dtop{padding-right:98px}.d-inv .dgo{display:none}
-/* Dos ojos de vista en la cabecera de Inversión y gastos: 🌐👁️ lote completo · 🐷👁️ por cerdo */
-.dvbtns{position:absolute;top:10px;right:10px;display:flex;gap:6px;z-index:2}
-.dvbtns .deye{position:static;width:41px;height:42px;font-size:14px;letter-spacing:-2px;white-space:nowrap}
-.dvbtns .deye.on{background:var(--ac);border-color:var(--ac);color:#1b1613;box-shadow:0 0 0 2px rgba(232,160,122,.25)}
-.dview{display:inline-block;margin:7px 0 0;padding:3px 10px;border-radius:999px;font-size:11.5px;font-weight:700;background:rgba(255,255,255,.08);border:1px solid var(--line);color:var(--tx);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:top}
-.dview.ind{background:rgba(232,160,122,.18);border-color:var(--ac);color:var(--ac)}
-.d-inv .dview+.dbig{margin-top:4px}
-/* Selector de cerdo (🐷👁️) */
-.vc-lst{display:flex;flex-direction:column;gap:8px;margin-top:10px}
-.vc-lst button{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;text-align:left;background:var(--s1);border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:12px;font:inherit;font-size:15px;font-weight:700;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.vc-lst button small{display:block;color:var(--mu);font-size:11.5px;font-weight:400;margin-top:2px}
-.vc-lst button span.vv{color:var(--ac);font-weight:800;white-space:nowrap}
-.vc-lst button.on{border-color:var(--ac);background:rgba(232,160,122,.14)}
-.vc-lst button.rst{border-style:dashed}
-.hg-ro{display:inline-block;margin:2px 0 0;padding:3px 10px;border-radius:999px;font-size:11.5px;font-weight:700;background:rgba(127,209,160,.12);border:1px solid var(--ok);color:var(--ok)}
-.hg-it .acts2{display:flex;gap:8px;margin-top:8px}
 .hg-sum{display:grid;grid-template-columns:1fr 1.4fr;gap:8px;margin:8px 0}
 .hg-sum div{background:var(--s1);border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center;min-width:0}
 .hg-sum span{display:block;color:var(--mu);font-size:11px}
@@ -551,25 +525,6 @@ nav button,.navback,#btnProy,header button{position:relative;z-index:1000;pointe
 .hg-chips .ico-cat{width:18px;height:18px;vertical-align:-4px}
 .hg-cat .ico-cat{width:16px;height:16px;vertical-align:-3px}
 .tag.enceba{color:var(--ok);border-color:var(--ok)}.tag.fin{color:var(--mu);border-color:var(--line)}
-/* ===== Pagos / Deudores (acceso rápido) ===== */
-.deye.dpagb{width:42px;height:42px;background:rgba(239,123,123,.16);border-color:var(--er)}
-.deye.dpagb.ok{background:rgba(127,209,160,.12);border-color:var(--ok)}
-.dpagb .dbdg{position:absolute;top:-6px;right:-6px;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--er);color:#1b1613;font:800 11px/18px system-ui,sans-serif;text-align:center;font-style:normal;box-sizing:border-box}
-.pg-sum{display:grid;grid-template-columns:1fr 1.4fr;gap:8px;margin:8px 0}
-.pg-sum div{background:var(--s1);border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center;min-width:0}
-.pg-sum span{display:block;color:var(--mu);font-size:11px}.pg-sum b{display:block;font-size:17px;margin-top:2px;overflow-wrap:anywhere}
-.pg-sum b.neg{color:var(--er)}
-.pg-it{background:var(--s1);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}
-.pg-top{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:8px}
-.pg-c{display:flex;flex-wrap:wrap;justify-content:center;gap:4px}.pg-c .tag{white-space:nowrap;font-size:11px;padding:2px 7px;margin:0}
-.pg-n{font-size:15px;line-height:1.25;min-width:0;overflow-wrap:anywhere}
-.pg-s{color:var(--er);font-weight:800;font-size:15px;white-space:nowrap}
-.pg-d{display:block;color:var(--mu);font-size:11.5px;margin-top:4px;line-height:1.35}
-.pg-acts{display:flex;gap:8px;margin-top:10px}
-.pg-acts button{flex:1;border-radius:10px;padding:10px 6px;font-size:13px;font-weight:700;white-space:nowrap;border:1px solid var(--line)}
-.pg-acts .pg-ab{background:var(--ac);border-color:var(--ac);color:#1b1613}
-.pg-acts .pg-wa{background:var(--s2);color:var(--ok);border-color:var(--ok)}
-.pg-vacio{text-align:center;color:var(--mu);padding:26px 10px;font-size:14px}
 .sheet{overscroll-behavior:contain}
 /* Tarjeta de gasto (insumos): izquierda flexible (producto + cantidad + proveedor + fecha) y derecha compacta (total + desglose en 2 lineas) */
 /* Modal de insumos: filas de 2 columnas (.g2 = display:grid; grid-template-columns:1fr 1fr; gap:10px). Los desplegables bajan a 13px para que sus textos quepan en media fila. */
@@ -737,9 +692,9 @@ body.lectura .vmodo-box .ojo-btn{background:rgba(255,255,255,.6);border-color:rg
 
 <!-- ============ PREVENTA ============ -->
 <section id="preventa">
-  <div class="pv-botonera"><button class="btn verde nuevo-btn" onclick="abrirNuevo('mEncargo')">➕ Nuevo Encargo</button><button class="btn sec nuevo-btn" onclick="abrirProgSac()">📅 Programar Sacrificio</button></div>
+  <button class="btn verde nuevo-btn" onclick="abrirNuevo('mEncargo')">➕ Nuevo Encargo</button>
+  <button class="btn sec nuevo-btn" onclick="abrirProgSac()">📅 Programar Sacrificio</button>
   <div class="card"><h3>📅 Sacrificios programados</h3><div id="pvProgLista"></div></div>
-  <div class="card" id="pvRealCard" style="display:none"><h3>✅ Sacrificios realizados</h3><div id="pvRealLista"></div></div>
   <div id="pvAlerta" style="margin-top:12px"></div>
 
   <div class="chips"><button class="pchip act" data-f="apartado">Apartados</button><button class="pchip" data-f="despachado">Despachados</button><button class="pchip" data-f="todos">Todos</button></div>
@@ -858,6 +813,9 @@ body.lectura .vmodo-box .ojo-btn{background:rgba(255,255,255,.6);border-color:rg
     <div class="vmodo-sw" id="vModoSw"><button type="button" id="vmCal" onclick="setModoVenta('caliente')">🔥 En caliente / Canal</button><button type="button" id="vmDes" onclick="setModoVenta('despiece')">🔪 Despiece / Cortes</button></div>
     <div class="g2"><div><label>Cliente (vecino)</label><input id="vCliente" placeholder="Nombre"></div>
     <div><label>Teléfono</label><input type="tel" inputmode="tel" id="vTel" placeholder="3001234567"></div></div>
+    <label>Flete</label>
+    <div class="vmodo-sw" id="vFlSw"><button type="button" id="vflNo" onclick="setFlete(false)">🚫 Sin flete</button><button type="button" id="vflSi" onclick="setFlete(true)">🚚 Con flete</button></div>
+    <div id="vFlBox" style="display:none"><label>Valor del flete ($)</label><input class="money" inputmode="numeric" id="vFlete" oninput="dbn.calcVenta()" placeholder="0"></div>
     <div id="vItems"></div>
     <button class="btn add" id="vAddItem" onclick="agregarItem()">+ Agregar otro corte</button>
     <div class="kpi" style="margin-top:12px"><span>Total venta</span><b id="vTotal">$0</b></div>
@@ -865,12 +823,6 @@ body.lectura .vmodo-box .ojo-btn{background:rgba(255,255,255,.6);border-color:rg
     <div id="vAbonoBox" style="display:none"><label>Valor abonado ($)</label><input class="money" inputmode="numeric" id="vAbono" oninput="dbn.calcVenta()" placeholder="0"></div>
     <div class="sub" style="margin:8px 0 0">Saldo pendiente: <b id="vSaldo" class="neg">$0</b></div>
     <button class="btn" onclick="guardarVenta()">Registrar venta</button>
-</div></div>
-
-<div class="modal" id="mPagos" onclick="if(event.target===this)cerrarForm('mPagos')"><div class="sheet">
-  <div class="mh"><h2>💵 Pagos pendientes</h2><button class="sm" onclick="cerrarForm('mPagos')">Cerrar</button></div>
-  <div class="pg-sum" id="pgSum"></div>
-  <div id="pgLista"></div>
 </div></div>
 
 <div class="modal" id="mAbono"><div class="sheet">
@@ -906,8 +858,8 @@ body.lectura .vmodo-box .ojo-btn{background:rgba(255,255,255,.6);border-color:rg
     <!-- Medición e inventario de sobrantes: 3 columnas iguales -->
     <div id="cRowMed">
       <div><label for="cCanal">Peso canal (kg)</label><input type="number" inputmode="decimal" id="cCanal" step="0.01" min="0" placeholder="0"></div>
-      <div><label for="cSobrante">Conc. sobrante (kg / bultos)</label><input type="number" inputmode="decimal" id="cSobrante" step="0.1" min="0" placeholder="kg"><input type="number" inputmode="decimal" id="cSobranteBul" step="0.01" min="0" placeholder="bultos" aria-label="Concentrado sobrante en bultos" style="margin-top:4px"></div>
-      <div><label for="cBoreRest">Bore restante (kg / @)</label><input type="number" inputmode="decimal" id="cBoreRest" step="0.1" min="0" placeholder="kg"><input type="number" inputmode="decimal" id="cBoreRestArr" step="0.01" min="0" placeholder="@" aria-label="Bore restante en arrobas" style="margin-top:4px"></div>
+      <div><label for="cSobrante">Conc. sobrante (kg)</label><input type="number" inputmode="decimal" id="cSobrante" step="0.1" min="0" placeholder="0"></div>
+      <div><label for="cBoreRest">Bore restante (kg)</label><input type="number" inputmode="decimal" id="cBoreRest" step="0.1" min="0" placeholder="0"></div>
     </div>
     <div class="sub" style="margin:6px 0 0">Canal ≈ <b id="canalLb">0</b> lb · Bore ≈ <b id="boreArr">0</b> @</div>
     <div class="sub" style="margin:2px 0 0">El alimento sobrante se descuenta del costo de este cerdo y pasa al inventario de los cerdos activos en ceba.</div>
@@ -950,37 +902,18 @@ body.lectura .vmodo-box .ojo-btn{background:rgba(255,255,255,.6);border-color:rg
     <div><label for="ecSobBore">Bore restante (kg / @)</label><input type="number" inputmode="decimal" step="0.1" min="0" id="ecSobBore" placeholder="kg" aria-label="Bore restante en kilos" oninput="ecSobSync('bore')"><input type="number" inputmode="decimal" step="0.01" min="0" id="ecSobBoreArr" placeholder="@" aria-label="Bore restante en arrobas" oninput="ecSobSync('arr')"></div>
   </div>
   <div class="sub" style="margin:6px 0 0">1 kg = 2 lb · 1 bulto = 40 kg · 1 @ = 12,5 kg. El sobrante se descuenta del costo de este cerdo y pasa a los cerdos activos en ceba.</div>
-  <h3 style="margin-top:16px">Datos de Sacrificio y Mano de Obra</h3>
-  <div id="ecRowSac">
-    <div style="grid-column:1/-1"><label for="ecFecha">Fecha del sacrificio</label><input type="date" id="ecFecha"></div>
-    <div><label for="ecMatSel">Matador</label><select id="ecMatSel" onchange="otroCampo('ecMatSel','ecMatOtro',true,true)"></select></div>
-    <div><label for="ecSacCosto">Valor pagado al matador ($)</label><input class="money" inputmode="numeric" id="ecSacCosto" placeholder="Ej: 50.000" oninput="ecManoTotal()"></div>
-    <div style="grid-column:1/-1;display:none"><label for="ecMatOtro">Nombre del matador</label><input type="text" id="ecMatOtro" placeholder="Ej: Don Luis" autocomplete="off"></div>
-    <div><label for="ecAyuSel">Ayudante (opcional)</label><select id="ecAyuSel" onchange="otroCampo('ecAyuSel','ecAyuOtro',true,true)"></select></div>
-    <div><label for="ecAyuCosto">Valor pagado al ayudante ($)</label><input class="money" inputmode="numeric" id="ecAyuCosto" placeholder="Ej: 20.000" oninput="ecManoTotal()"></div>
-    <div style="grid-column:1/-1;display:none"><label for="ecAyuOtro">Nombre del ayudante</label><input type="text" id="ecAyuOtro" placeholder="Ej: Doña Marta" autocomplete="off"></div>
-  </div>
-  <div class="kpi" style="margin-top:10px"><span>Total mano de obra</span><b id="ecManoTot">$0</b><div class="sub" id="ecManoNota" style="margin:4px 0 0"></div></div>
-  <div class="sub" style="margin:6px 0 0">Al guardar, este total se registra o actualiza en «Inversión y gastos» (Sacrificio / Matarife), ligado solo a este cerdo.</div>
   <h3 style="margin-top:16px">Pesaje del despiece (en libras, lb)</h3><div id="ecCortes"></div>
   <div class="kpi" style="margin-top:14px"><span>Balance del despiece vs canal</span><div class="sub" style="margin:6px 0 0" id="ecResumen"></div></div>
   <h3 style="margin-top:16px">Stock resultante</h3>
   <div class="stock s5" id="ecStock"></div>
   <button class="btn" onclick="ecGuardar()">Guardar cambios</button>
-  <!-- Eliminar sacrificio: el cerdo vuelve a «En ceba» (si no tiene ventas) -->
-  <button class="btn" id="ecAnular" onclick="eliminarSacrificio(ecId)" style="background:#3a1a1a;color:#ff8a80;border:1px solid #6b2a2a;margin-top:10px">🗑️ Eliminar Sacrificio</button>
+  <!-- Anular sacrificio: solo si el cerdo NO tiene un gasto de Sacrificio / Matarife en Inversión y gastos -->
+  <button class="btn" id="ecAnular" onclick="anularSacrificio()" style="background:#3a1a1a;color:#ff8a80;border:1px solid #6b2a2a;margin-top:10px">↩️ Anular / Deshacer sacrificio</button>
   <div class="sub" id="ecAnularInfo" style="margin:6px 0 0"></div>
 </div></div>
 
-<div class="modal" id="mVistaInv" onclick="if(event.target===this)cerrarForm('mVistaInv')"><div class="sheet">
-  <div class="mh"><h2>🐷👁️ Ver por cerdo</h2><button class="sm" onclick="cerrarForm('mVistaInv')">Cerrar</button></div>
-  <div class="sub" style="margin:2px 0 0">Elige un cerdo: la tarjeta cambia y se abre su historial individual (solo lectura).</div>
-  <div class="vc-lst" id="vcLista"></div>
-</div></div>
-
 <div class="modal" id="mHist" onclick="if(event.target===this)cerrarForm('mHist')"><div class="sheet">
-  <div class="mh"><h2 id="hgTitulo">👁️ Historial de gastos</h2><button class="sm" onclick="cerrarForm('mHist')">Cerrar</button></div>
-  <div class="hg-ro" id="hgRO" style="display:none">🔒 Solo lectura · aquí no se puede editar ni eliminar</div>
+  <div class="mh"><h2>👁️ Historial de gastos</h2><button class="sm" onclick="cerrarForm('mHist')">Cerrar</button></div>
   <div class="hg-sum" id="hgSum"></div>
   <div class="hg-chips" id="hgChips"></div>
   <div id="hgLista"></div>
@@ -1768,15 +1701,6 @@ function contactoHTML(l){
   return `<div class="contacto"><div><b>${esc(l.proveedor||"Sin nombre")}</b></div>${l.provUbic?`<div>📍 ${esc(l.provUbic)}</div>`:""}${l.provTel?`<div>📞 ${esc(l.provTel)}<br><a href="tel:${esc(String(l.provTel).replace(/[^\d+]/g,""))}">Llamar</a><a href="https://wa.me/${telWA(l.provTel)}" target="_blank" rel="noopener">Escribir por WhatsApp</a></div>`:""}</div>`;
 }
 function setFiltroInversion(k){ invFiltroCerdo=k||""; renderInversion(); }
-/* Consumo neto real de una compra de Concentrado/Bore para el cerdo e (usa el sobrante reportado en los sacrificios: ver ajusteSobrante) → {tit,monto} o null */
-function netoConsumido(l,q,ez){
-  const c=conceptoIns(l); if(!ez||!q||(c!=="Concentrado"&&c!=="Bore")) return null;
-  try{
-    const d=detInsumoNeto(l,q); let tit=d.tit;
-    if(c==="Bore"&&l.kilos>0){ const kg=l.kilos*(q.fk!=null?q.fk:q.f); tit="Bore • "+peso(kg)+" kg ("+peso(kg/ARROBA_KG)+" @)"; }
-    return {tit,monto:Math.round(d.monto)};
-  }catch(e){ return null; }
-}
 function renderInversion(){
   { const pl=plantelCerdos(); if(invFiltroCerdo&&!pl.some(e=>e.key===invFiltroCerdo)) invFiltroCerdo="";
     fichasCerdo("iFiltroCerdo",invFiltroCerdo,"setFiltroInversion","Lote Completo",pl.map(e=>({key:e.key,nombre:e.nombre})));
@@ -1790,29 +1714,15 @@ function renderInversion(){
     return `<div class="card inv"><div class="row" style="padding:0 0 8px;border:0"><div><b>${l.cantidad} cerdos · ${peso(prom)} kg por lechón</b><small>${fechaLarga(l.fecha)}${l.proveedor?" · "+esc(l.proveedor):" · Sin proveedor"}</small><small>Peso total ${peso(tot)} kg${l.individual?" · pesaje individual":""}</small></div><div class="num">${money(totC)}${fl?`<small>compra ${money(l.valor)} + flete ${money(fl)}</small>`:""}<small>≈ ${money(totC/(l.cantidad||1))} c/u</small></div></div>
     <div class="acts2">${tiene?`<button class="sm" onclick="toggleInv('${l.id}')">${ab?"Ocultar contacto":"Ver contacto"}</button>`:""}${lst.length?`<button class="sm" onclick="toggleInv('${l.id}A')">${abA?"Ocultar cerdos":"Ver cerdos"}</button>`:""}<button class="sm" onclick="editarLote('${l.id}')">✏️ Editar</button><button class="sm del" onclick="borrarDoc('gastos_cerdos','${l.id}')">Eliminar</button></div>${ab?contactoHTML(l):""}${abA?`<div class="contacto">${lst.map((a,i)=>`<div>#${i+1} · ${a.arete?"Arete "+esc(a.arete):"Sin arete"} · ${peso(a.kg)} kg${a.arete&&areteUsada(a.arete)?" · sacrificado":""}</div>`).join("")}</div>`:""}</div>`;
   }).join(""):'<div class="card empty">Aún no hay compras de lechones. Toca el botón de arriba para registrar la primera.</div>';
-  /* Filtro por cerdo: alimento/insumos solo mientras el cerdo estaba vivo (cuota de cuotaIns: compras posteriores a su sacrificio no le tocan)
-     y el gasto de Sacrificio / Matarife solo si está ligado explícitamente a ese cerdo; en «Lote Completo» se ve todo. */
-  const plI=plantelCerdos(), ezI=invFiltroCerdo?plI.find(e=>e.key===invFiltroCerdo):null;
-  let insL=D.insumos.map(l=>({l,q:null}));
-  if(ezI){
-    insL=[]; D.insumos.forEach(l=>{
-      let q=null; try{ q=cuotaIns(l,ezI,plI); }catch(e){ q=null; }
-      if(conceptoIns(l)===C_SAC){ const sl=sacLigado(l,ezI); if(!(sl&&sl.mio)) return; }   /* mano de obra: únicamente si es de este cerdo */
-      if(!q) return;
-      insL.push({l,q});
-    });
-  }
-  $("listaIns").innerHTML=insL.length?(ezI?`<div class="sub" style="margin:0 0 8px">Gastos que le corresponden a <b>${esc(ezI.nombre)}</b> (hasta su sacrificio)</div>`:"")+ord(insL.map(o=>o.l)).map(l=>{
-    const fl=l.flete||0, q=(insL.find(o=>o.l===l)||{}).q, tot=(l.costo||0)+fl, parte=ezI&&q&&q.n>1, nt=netoConsumido(l,q,ezI);
-    /* Concentrado / Bore en la pestaña de un cerdo: cantidad y valor NETOS consumidos = (compra − sobrante reportado al sacrificar) ÷ cerdos vivos */
-    const conSob=nt&&q&&Math.abs((q.fm!=null?q.fm:q.f)-q.f)>1e-9;
-    return `<div class="row" style="display:block"><div class="gi-top"><div class="gi-l">${nt?esc(nt.tit)+(l.proveedor?" • "+esc(l.proveedor):""):insumoTitulo(l,true)}<small>${fechaTxt(l.fecha)}</small></div><div class="gi-r"><b>${money(nt?nt.monto:(ezI&&q?tot*q.f:tot))}</b>${nt?`<small class="gi-f"><span>${conSob?"neto de sobrante":"cuota 1/"+q.n} · compra total ${money(tot)}</span></small>`:(parte?`<small class="gi-f"><span>cuota 1/${q.n} de ${money(tot)}</span></small>`:(fl?`<small class="gi-f"><span>compra ${money(l.costo)}</span> + <span>flete ${money(fl)}</span></small>`:""))}${conceptoIns(l)===C_SAC?"":(respFlete(l)?`<small class="gi-t">Transp: ${esc(respFlete(l))}</small>`:"")}</div></div>
+  $("listaIns").innerHTML=D.insumos.length?ord(D.insumos).map(l=>{
+    const fl=l.flete||0;
+    return `<div class="row" style="display:block"><div class="gi-top"><div class="gi-l">${insumoTitulo(l,true)}<small>${fechaTxt(l.fecha)}</small></div><div class="gi-r"><b>${money((l.costo||0)+fl)}</b>${fl?`<small class="gi-f"><span>compra ${money(l.costo)}</span> + <span>flete ${money(fl)}</span></small>`:""}${conceptoIns(l)===C_SAC?"":(respFlete(l)?`<small class="gi-t">Transp: ${esc(respFlete(l))}</small>`:"")}</div></div>
     <div class="acts2" style="margin-top:8px"><button class="sm" onclick="editarInsumo('${l.id}')">✏️ Editar</button><button class="sm del" onclick="borrarGastoIns('${l.id}')">Eliminar</button></div></div>`;
-  }).join(""):`<div class="empty">${ezI?"No hay gastos de alimento o insumos para "+esc(ezI.nombre)+".":"Aún no hay gastos de alimento o insumos."}</div>`;
+  }).join(""):'<div class="empty">Aún no hay gastos de alimento o insumos.</div>';
 }
 
 /* ===== Historial de gastos e inversión (👁️): lechones + concentrado, medicinas, bore, fletes… en una sola lista ===== */
-let hgFiltro="", hgDesc=true, hgModo="edit", hgCerdoKey="";   /* hgModo: "edit" (tradicional, con Editar/Eliminar) · "lote" y "cerdo" (vistas rápidas de solo lectura) */
+let hgFiltro="", hgDesc=true;
 const HG_ICO={"Lechones":"🐖","Concentrado":"🌾","Medicamento / Insumos":"💊","Bore":"🌱","Fletes":"🚚","Sacrificio / Matarife":"🔪","Otro":"📦"};
 /* Bulto de fique amarrado (SVG propio, sin archivos externos: funciona offline). Para usar tu PNG, cambia el valor de HG_IMG.Concentrado
    por "img/bulto-concentrado.png" (y agrégalo a la lista de caché de sw.js) */
@@ -1836,57 +1746,26 @@ function hgMovimientos(){
 }
 function setHgFiltro(k){ hgFiltro=k||""; renderHistorialGastos(); }
 function setHgOrden(){ hgDesc=!hgDesc; renderHistorialGastos(); }
-function hgAbrir(modo,key){
-  hgModo=modo; hgCerdoKey=key||""; hgFiltro=""; hgDesc=true;
+function abrirHistorialGastos(){
   $("mHist").classList.add("open"); renderHistorialGastos();
   const s=$("mHist").querySelector(".sheet"); if(s) s.scrollTop=0;
-}
-function abrirHistorialGastos(){ hgAbrir("edit",""); }   /* botón «👁️ Historial»: historial tradicional con Editar y Eliminar */
-/* Movimientos de UN cerdo: su lechón + la cuota NETA real de cada gasto que le corresponde (sobrante descontado, nunca negativa) */
-function hgMovimientosCerdo(ez,pl){
-  const R=Math.round, iv=inversionCerdo(ez,pl), m=[];
-  let fl="",acc=0; [...D.lotes].sort((a,b)=>(a.fecha||"").localeCompare(b.fecha||"")||(a.creado||0)-(b.creado||0)).forEach(l=>{ const n=l.cantidad||0; if(!fl&&ez.idx>=acc&&ez.idx<acc+n) fl=l.fecha||""; acc+=n; });
-  m.push({cat:"Lechones",fecha:fl,creado:0,nota:"Su lechón (compra + flete)",compra:0,flete:0,valor:Math.max(0,iv.lechon),det:""});
-  D.insumos.forEach(x=>{
-    const q=cuotaIns(x,ez,pl); if(!q) return;                       /* compra posterior a su sacrificio o de otro cerdo: no le toca */
-    const bruto=(x.costo||0)+(x.flete||0), f=q.fm!=null?q.fm:q.f, v=Math.max(0,R(bruto*f));
-    if(v<=0) return;
-    const neta=q.fm!=null&&Math.abs(q.fm-q.f)>1e-9;
-    m.push({cat:conceptoIns(x)||"Otro",fecha:x.fecha||"",creado:x.creado||0,nota:insumoTitulo(x),compra:v,flete:0,valor:v,det:(neta?"cuota neta (sobrante descontado)":"cuota")+" · 1/"+q.n+" de "+money(bruto)});
-  });
-  const dif=iv.total-m.reduce((a,x)=>a+x.valor,0);                  /* redondeo: la lista suma lo mismo que la tarjeta */
-  if(dif&&Math.abs(dif)<=3){ const mx=m.reduce((a,x)=>x.valor>a.valor?x:a,m[0]); mx.valor+=dif; }
-  return m;
 }
 /* Historial de solo lectura (consulta/auditoría): editar y eliminar se hacen en la pestaña Inversión */
 function renderHistorialGastos(){
   try{
     const md=$("mHist"); if(!md||!md.classList.contains("open")) return;   /* solo se pinta con el modal abierto */
-    const ro=hgModo!=="edit";
-    let todos, ttl="👁️ Historial de gastos", lblTot="Total invertido";
-    if(hgModo==="cerdo"){
-      const pl=plantelCerdos(), ez=pl.find(e=>e.key===hgCerdoKey);
-      if(!ez){ $("hgTitulo").textContent="🐷👁️ Historial Individual"; $("hgRO").style.display=""; $("hgSum").innerHTML=""; $("hgChips").innerHTML=""; $("hgLista").innerHTML='<div class="empty">Ese cerdo ya no está en el lote.</div>'; return; }
-      todos=hgMovimientosCerdo(ez,pl); ttl="🐷👁️ Historial Individual del "+ez.nombre; lblTot="Inversión del cerdo";
-    } else {
-      todos=hgMovimientos();
-      if(hgModo==="lote") ttl="🌐👁️ Historial Global de Inversión y Gastos";
-    }
-    $("hgTitulo").textContent=ttl; $("hgRO").style.display=ro?"":"none";
-    const cats=[...new Set(todos.map(x=>x.cat))];
+    const todos=hgMovimientos(), cats=[...new Set(todos.map(x=>x.cat))];
     if(hgFiltro&&!cats.includes(hgFiltro)) hgFiltro="";
     const lst=todos.filter(x=>!hgFiltro||x.cat===hgFiltro).sort((a,b)=>{
       const r=(a.fecha||"").localeCompare(b.fecha||"")||(a.creado-b.creado); return hgDesc?-r:r; });
     const tot=lst.reduce((a,x)=>a+x.valor,0);
-    $("hgSum").innerHTML=`<div><span>Movimientos</span><b>${lst.length}</b></div><div><span>${hgFiltro?esc(hgFiltro):lblTot}</span><b>${money(tot)}</b></div>`;
+    $("hgSum").innerHTML=`<div><span>Movimientos</span><b>${lst.length}</b></div><div><span>${hgFiltro?esc(hgFiltro):"Total invertido"}</span><b>${money(tot)}</b></div>`;
     $("hgChips").innerHTML=[""].concat(cats).map(c=>`<button class="${c===hgFiltro?"on":""}" data-k="${esc(c)}" onclick="setHgFiltro(this.dataset.k)">${c?hgIco(c)+" "+esc(c):"Todos"}</button>`).join("")
       +`<button class="ord" onclick="setHgOrden()">${hgDesc?"↓ Recientes":"↑ Antiguos"}</button>`;
     $("hgLista").innerHTML=lst.length?lst.map(x=>`<div class="hg-it">
   <div class="hg-top"><span>📅 ${fechaTxt(x.fecha)}</span><span class="hg-cat">${hgIco(x.cat)} ${esc(x.cat)}</span></div>
   <div class="hg-mid"><div class="hg-n">${x.nota}</div><b class="hg-v">${money(x.valor)}</b></div>
   ${x.flete?`<small class="hg-fl">compra ${money(x.compra)} + flete ${money(x.flete)}</small>`:""}
-  ${x.det?`<small class="hg-fl">${esc(x.det)}</small>`:""}
-  ${!ro&&x.id?`<div class="acts2 ro-hide"><button class="sm" onclick="${x.tipo==="lote"?"editarLote":"editarInsumo"}('${x.id}')">✏️ Editar</button><button class="sm del" onclick="${x.tipo==="lote"?"borrarDoc('gastos_cerdos','"+x.id+"')":"borrarGastoIns('"+x.id+"')"}">🗑️ Eliminar</button></div>`:""}
 </div>`).join("")
       :'<div class="empty">Aún no hay movimientos registrados.</div>';
   }catch(e){}
@@ -1929,12 +1808,7 @@ function sumarCortes(){
   panelPVSac();
 }
 $("cCanal").addEventListener("input",sumarCortes);
-/* Unidades siempre normalizadas a KILOS: lo que se escriba en @ o en bultos se convierte al campo de kg (1 @ = 12,5 kg; 1 bulto = 40 kg); lo guardado y calculado es solo kg */
-const redU=n=>Math.round(n*100)/100;
-$("cBoreRest").addEventListener("input",()=>{ $("boreArr").textContent=peso(val("cBoreRest")/ARROBA_KG); $("cBoreRestArr").value=val("cBoreRest")>0?redU(val("cBoreRest")/ARROBA_KG):""; });
-$("cBoreRestArr").addEventListener("input",()=>{ const kg=redU(val("cBoreRestArr")*ARROBA_KG); $("cBoreRest").value=kg>0?kg:""; $("boreArr").textContent=peso(kg/ARROBA_KG); });
-$("cSobrante").addEventListener("input",()=>{ $("cSobranteBul").value=val("cSobrante")>0?redU(val("cSobrante")/KG_BULTO_CONC):""; });
-$("cSobranteBul").addEventListener("input",()=>{ const kg=redU(val("cSobranteBul")*KG_BULTO_CONC); $("cSobrante").value=kg>0?kg:""; });
+$("cBoreRest").addEventListener("input",()=>{ $("boreArr").textContent=peso(val("cBoreRest")/ARROBA_KG); });   /* 1 @ = 12,5 kg */
 /* Sincroniza el costo/encargado del sacrificio con la lista de gastos (concepto «Sacrificio / Matarife»), dentro del mismo lote atómico.
    - Cerdo con gasto ya ligado: se actualiza ese gasto (si cubre varios cerdos, solo cambia la parte de este cerdo en el total).
    - Sin gasto ligado y con costo > 0: se crea un gasto nuevo ligado al cerdo.
@@ -2009,7 +1883,7 @@ function guardarCerdo(){
   const sobra=BUCKETS.some(b=>pvLb(pvDe(nombre,arete),b.k,{...cortes,...piezas})>(cortes[b.k]||0)+1e-9);   /* BUCKETS ya incluye los personalizados registrados */
   bt.commit().catch(e=>toast("Error nube: "+e.code)); /* no bloquea si estás sin red */
   ayuRecordar(ayuS);   /* el nombre nuevo queda en la lista de ayudantes para los próximos registros */
-  $("cNombre").value="";$("cCanal").value="";$("cSobrante").value="";$("cSobranteBul").value="";$("cBoreRest").value="";$("cBoreRestArr").value="";$("boreArr").textContent="0";$("cSacCosto").value="";$("cAyuCosto").value="";$("cFleteCosto").value="";$("cFleteConc").value="";$("cMatSel").selectedIndex=0;$("cMatOtro").value="";otroCampo("cMatSel","cMatOtro",true);$("cAyuSel").selectedIndex=0;$("cAyuOtro").value="";otroCampo("cAyuSel","cAyuOtro",true);ayuOpcionesC();$("cSacInfo").textContent="";sacAuto=false;fechaSacAuto=false;$("cFecha").value=hoy();
+  $("cNombre").value="";$("cCanal").value="";$("cSobrante").value="";$("cBoreRest").value="";$("boreArr").textContent="0";$("cSacCosto").value="";$("cAyuCosto").value="";$("cFleteCosto").value="";$("cFleteConc").value="";$("cMatSel").selectedIndex=0;$("cMatOtro").value="";otroCampo("cMatSel","cMatOtro",true);$("cAyuSel").selectedIndex=0;$("cAyuOtro").value="";otroCampo("cAyuSel","cAyuOtro",true);ayuOpcionesC();$("cSacInfo").textContent="";sacAuto=false;fechaSacAuto=false;$("cFecha").value=hoy();
   limpiarCortes();$("cIntDesc").value="";$("cIntLb").value="";setTipoSalida("despiece");llenarCNombre();infoFechaSac();panelPVSac();cerrarForm("mSacrificio");
   toast(nombre+" guardado"+((np||nv)?" · fecha actualizada en "+np+" preventa"+(np===1?"":"s")+" y "+nv+" venta"+(nv===1?"":"s"):"")+(sobra?" ⚠️ Las preventas superan los cortes":"")+(((sobConcKg>0||sobBoreKg>0)&&vivosAntes<=1)?" · ℹ️ El sobrante no se traslada: no quedan cerdos en ceba":""));
   /* Último cerdo del lote: ofrecer el cierre del proyecto */
@@ -2131,13 +2005,6 @@ function editarCerdo(id){
     else { fxModo("ec",f,false,"",false); const a=fxDesdePreventa(c,f); if(a) fxModo("ec",f,a.u,a.u?String(a.q):"",false); }
   });
   xcSyncPreventa("ec",c);   /* cortes especiales pedidos en preventa */
-  { /* Datos de sacrificio y mano de obra guardados en el cerdo (o, si faltan, en su gasto ligado) */
-    const g=gastoDeCerdo(c)||gastoAsociadoSac(c)||{}, tot=+c.costoBeneficio||0, ayu=Math.min(+c.costoAyudante||0,tot), fle=Math.min(+c.costoFleteCarne||0,Math.max(tot-ayu,0));
-    $("ecFecha").value=c.fecha||c.fechaBeneficio||hoy();
-    $("ecMatSel").innerHTML=matListaHtml(); $("ecAyuSel").innerHTML=ayuListaHtml();
-    ponerMat("ecMatSel","ecMatOtro",respMat(c)||respMat(g)); ponerMat("ecAyuSel","ecAyuOtro",respAyu(c)||respAyu(g));
-    $("ecSacCosto").value=tot-ayu-fle>0?miles(tot-ayu-fle):""; $("ecAyuCosto").value=ayu>0?miles(ayu):"";
-    ecManoTotal(); }
   ecCalc(); ecAnularEstado(c); $("mEditCerdo").classList.add("open"); $("mEditCerdo").querySelector(".sheet").scrollTop=0;
 }
 /* ===== Anular / deshacer sacrificio (condicional) ===== */
@@ -2150,30 +2017,10 @@ const MSG_NO_ANULAR="No se puede anular: este sacrificio ya cuenta con pesajes, 
 /* Solo se puede anular si el despiece está en ceros, sin ventas y sin gasto asociado en Inversión y gastos */
 const anulacionBloqueada = c => tienePesaje(c) || cerdoConVentas(c) || !!gastoAsociadoSac(c);
 function ecAnularEstado(c){
-  const b=$("ecAnular"), i=$("ecAnularInfo"), v=cerdoConVentas(c);
-  b.setAttribute("aria-disabled",v?"true":"false"); b.style.opacity=v?".4":""; b.style.cursor=v?"not-allowed":"";
-  i.textContent=v?"Este cerdo tiene ventas registradas: elimínalas o corrígelas antes de eliminar el sacrificio.":"Elimina el sacrificio (y su gasto de mano de obra): el cerdo vuelve a «En ceba».";
-}
-/* Eliminar sacrificio (de prueba o por error): borra el registro del cerdo y su gasto de mano de obra; el cerdo vuelve a «En ceba».
-   Si el gasto cubría a varios cerdos, solo se le quita la parte de este cerdo. No se permite si el cerdo ya tiene ventas. */
-function eliminarSacrificio(id){
-  const c=D.cerdos.find(x=>x.id===id)||R.cerdos.find(x=>x.id===id); if(!c) return;
-  if(cerdoConVentas(c)){ toast("No se puede eliminar: "+c.nombre+" tiene ventas registradas. Elimínalas o corrígelas primero."); return; }
-  if(!db) return toast("Configura Firebase primero");
-  const g=gastoAsociadoSac(c), ids=g&&Array.isArray(g.cerdosIds)?g.cerdosIds:[], solo=!!g&&ids.filter(i=>i!==c.id).length===0;
-  if(!confirm("¿Eliminar el sacrificio de "+c.nombre+"?\n\n• El cerdo vuelve a «En ceba» y se borra su registro de despiece"+(tienePesaje(c)?" (con sus pesajes)":"")+".\n"+(g?(solo?"• Se elimina su gasto de mano de obra ("+money(g.costo||0)+") de Inversión y gastos.":"• Se quita su parte del gasto de sacrificio compartido en Inversión y gastos."):"• No tiene gasto de sacrificio asociado.")+"\n\nEsta acción no se puede deshacer.")) return;
-  const bt=db.batch(); bt.delete(db.collection("cerdos").doc(c.id));
-  if(g){
-    if(solo){ bt.delete(db.collection("gastos_cerdos").doc(g.id)); R.insumos=R.insumos.filter(x=>x.id!==g.id); }
-    else{
-      const upd={cerdosIds:ids.filter(i=>i!==c.id),cerdosNombres:(g.cerdosNombres||[]).filter(n=>norm(n)!==norm(c.nombre)),
-        costo:Math.max((g.costo||0)-(c.costoBeneficio||0),0),costoAyudante:Math.max((g.costoAyudante||0)-(c.costoAyudante||0),0),costoFleteCarne:Math.max((g.costoFleteCarne||0)-(c.costoFleteCarne||0),0)};
-      bt.set(db.collection("gastos_cerdos").doc(g.id),upd,{merge:true}); Object.assign(g,upd);
-    }
-  }
-  bt.commit().catch(e=>toast("Error nube: "+(e.code||e.message)));
-  R.cerdos=R.cerdos.filter(x=>x.id!==c.id);   /* renderAll vuelve a filtrar D desde R: contadores, disponibles y gastos se recalculan */
-  cerrarForm("mEditCerdo"); renderAll(); toast(c.nombre+" · sacrificio eliminado, de nuevo en ceba");
+  const b=$("ecAnular"), i=$("ecAnularInfo"), bloq=anulacionBloqueada(c);
+  /* aria-disabled (y no disabled) para que al tocarlo igual muestre el mensaje */
+  b.setAttribute("aria-disabled",bloq?"true":"false"); b.style.opacity=bloq?".4":""; b.style.cursor=bloq?"not-allowed":"";
+  i.textContent=bloq?MSG_NO_ANULAR+" Solo puedes editar el despiece.":"Despiece en ceros, sin ventas ni gasto asociado: puedes anular el sacrificio y el cerdo vuelve a «En ceba».";
 }
 function anularSacrificio(){
   const c=D.cerdos.find(x=>x.id===ecId); if(!c) return;
@@ -2200,11 +2047,6 @@ function sanearDespiece(){
     toast(h.length+" cerdo"+(h.length===1?"":"s")+" restaurado"+(h.length===1?"":"s")+" a En ceba");
   },600);
 }
-/* Total de mano de obra del modal Editar: matador + ayudante (+ flete de carne ya registrado, que no se edita aquí) */
-function ecManoTotal(){
-  const c=D.cerdos.find(x=>x.id===ecId), fle=c?Math.max(+c.costoFleteCarne||0,0):0, t=mval("ecSacCosto")+mval("ecAyuCosto")+fle;
-  $("ecManoTot").textContent=money(t); $("ecManoNota").textContent=fle>0?"Incluye flete de carne "+money(fle)+" ya registrado.":"";
-}
 function ecGuardar(){
   const c=D.cerdos.find(x=>x.id===ecId); if(!c) return;
   const canalKg=ecVal("ecCanal"); if(canalKg<=0) return toast("Ingresa el peso en canal (kg)");
@@ -2219,32 +2061,12 @@ function ecGuardar(){
   const neg=ecClaves(c).filter(b=>(cortes[b.k]||0)<vendidoCorte(c.id,b.k)-1e-9);
   if(neg.length&&!confirm("Ya se vendió más de lo que dejaste en: "+neg.map(b=>b.n).join(", ")+".\nEl stock quedaría en negativo.\n\n¿Guardar de todos modos?")) return;
   if(!db) return toast("Configura Firebase primero");
-  /* Fecha y mano de obra: mismas validaciones que «Registrar sacrificio» */
-  const fechaN=$("ecFecha").value; if(!fechaN) return toast("Ingresa la fecha del sacrificio");
-  const matV=mval("ecSacCosto"), ayuV=mval("ecAyuCosto"), matN=encargadoForm("ecMatSel","ecMatOtro"), ayuN=encargadoForm("ecAyuSel","ecAyuOtro");
-  if($("ecMatSel").value==="__otro"&&!matN) return toast("Escribe el nombre del matador");
-  if($("ecMatSel").value==="__otro"&&/^otro$/i.test($("ecMatOtro").value.trim())) return toast("Escribe el nombre real del matador, no la palabra Otro");
-  if(matV>0&&!matN) return toast("Selecciona el matador al que corresponde el valor");
-  if(ayuV>0&&!$("ecAyuSel").value) return toast("Selecciona el ayudante al que corresponde el valor");
-  if($("ecAyuSel").value==="__otro"&&!ayuN) return toast("Escribe el nombre del ayudante");
-  if($("ecAyuSel").value==="__otro"&&/^otro$/i.test($("ecAyuOtro").value.trim())) return toast("Escribe el nombre real del ayudante, no la palabra Otro");
   const sobC=Math.max(ecVal("ecSobConc"),0), sobB=Math.max(ecVal("ecSobBore"),0);   /* alimento sobrante: queda guardado en el cerdo */
   const upd={canalKg,canal:canalKg*2,cortes,cortesNom,cortesUnd,piezas,hueso:huMapa("e"),otrosDesc:lega?lega.n:"",sobranteKg:sobC,sobranteBultos:sobC/KG_BULTO_CONC,boreRestanteKg:sobB,boreRestanteArrobas:sobB/ARROBA_KG};
   /* update() reemplaza el mapa completo de cortes (no mezcla con claves antiguas como pierna/brazo) */
-  upd.fecha=fechaN;
-  const bt=db.batch(), ref=db.collection("cerdos").doc(ecId);
-  /* Mano de obra -> gasto «Sacrificio / Matarife» ligado SOLO a este cerdo (se actualiza el que ya tenía o se crea uno nuevo) */
-  const sg=sincGastoSac(bt,{cid:c.id,nombre:c.nombre,fecha:fechaN,costo:matV,ayuCosto:ayuV,fleteCosto:+c.costoFleteCarne||0,fleteConc:c.conceptoFleteCarne||"",mat:matN,ayu:ayuN,pend:c,gProg:gastoAsociadoSac(c)});
-  Object.assign(upd,sg);
-  bt.update(ref,upd);   /* update() reemplaza el mapa completo de cortes (no mezcla con claves antiguas como pierna/brazo) */
-  let np=0,nv=0;
-  if(fechaN!==c.fecha){ const pl=planFechaSac(c.nombre,c.arete||"",c.id,fechaN);   /* la nueva fecha se propaga a preventas y ventas del cerdo */
-    pl.pvs.forEach(p=>bt.set(db.collection("preventas_cerdos").doc(p.id),{fechaSacrificio:fechaN},{merge:true}));
-    pl.vs.forEach(v=>bt.set(db.collection("ventas_cerdos").doc(v.id),{fechaSacrificio:fechaN},{merge:true})); np=pl.pvs.length; nv=pl.vs.length; }
-  bt.commit().catch(e=>toast("Error nube: "+(e.code||e.message)));
-  ayuRecordar(ayuN);
+  db.collection("cerdos").doc(ecId).update(upd).catch(e=>toast("Error nube: "+(e.code||e.message)));
   Object.assign(c,upd); /* refleja el cambio al instante, aun sin red */
-  cerrarForm("mEditCerdo"); renderAll(); toast(c.nombre+" actualizado · stock y mano de obra recalculados"+((np||nv)?" · fecha actualizada en "+np+" preventa"+(np===1?"":"s")+" y "+nv+" venta"+(nv===1?"":"s"):""));
+  cerrarForm("mEditCerdo"); renderAll(); toast(c.nombre+" actualizado · stock recalculado");
 }
 function renderVivos(){
   const py=proyActual(),el=$("vivosLote"); if(!el) return;
@@ -2254,50 +2076,26 @@ function renderVivos(){
     (vs.length?vs.map(v=>`<span class="tag ar" style="margin:0 6px 6px 0;display:inline-block">${esc(v.label)}</span>`).join(""):'<div class="empty">No quedan cerdos por sacrificar en este lote.</div>')+`</div>`;
   if($("vivosCeba")) $("vivosCeba").innerHTML=el.innerHTML;
 }
-/* Despiece agotado: tiene cortes registrados y TODOS están en Disp. = 0 (vendido el 100% de la carne) */
-function despieceAgotado(c){
-  try{ const f=stockFilas(c,false); return f.length>0&&f.some(x=>x.n>1e-9)&&f.every(x=>x.dp<=1e-9); }catch(e){ return false; }
-}
-const invAbiertos=new Set();   /* cerdos agotados cuya tabla está desplegada con «Ver tabla» */
-function toggleInvFin(id){ if(invAbiertos.has(id)) invAbiertos.delete(id); else invAbiertos.add(id); renderInventario(); }
-const MES_FIN=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
-const fechaFin = f => { const q=String(f||"").split("-"); return (q.length===3&&+q[1]>=1&&+q[1]<=12)?(+q[2])+" de "+MES_FIN[+q[1]-1]+". "+q[0]:fechaTxt(f); };
 function renderInventario(){
   renderVivos();
   const cs=[...D.cerdos].sort((a,b)=>(a.creado||0)-(b.creado||0));
-  const activos=cs.filter(c=>!despieceAgotado(c)), fin=cs.filter(despieceAgotado);
-  const cuerpo=c=>{
+  $("inventario").innerHTML=cs.length?cs.map(c=>{
     const mine=pvDe(c.nombre,c.arete),fal=faltantes(c),bk=BUCKETS.filter(b=>pvLb(mine,b.k)>0);
-    return `${stockTablaHTML(c,false,"Inicial")}
-  ${piezasTxt(c)}
-  ${bk.length?`<div class="sub" style="margin:10px 0 0">Preventa apartada: ${bk.map(b=>{const a=pvLb(mine,b.k),d=dispBucket(c,b);return `<span class="${a>d+1e-9?"neg":"pos"}">${b.n} ${peso(a)} lb</span>`}).join(" · ")}</div>`:""}
-  ${fal.length?`<div class="alerta" style="margin:12px 0 0">⚠️ Falta carne para la preventa: ${fal.map(x=>`${x.n} (−${peso(x.ap-x.d)} lb)`).join(", ")}</div>`:""}`;
-  };
-  const tarjeta=c=>{
     const mat=respMat(c)||respMat(gastoDeCerdo(c)||{});   /* encargado del sacrificio: el del cerdo o, si falta, el de su gasto */
     return `<div class="card"><div class="row" style="padding-top:0;align-items:flex-start;gap:8px"><div style="flex:1 1 0;min-width:0"><b>${esc(c.nombre)}</b>${mat?` <span style="color:var(--mu);font-size:13px;font-weight:600">• Matarife: ${esc(mat)}</span>`:""}${c.arete?` <span class="tag ar">Arete ${esc(c.arete)}</span>`:""}<small>${fechaTxt(c.fecha)} · canal ${peso(kgDe(c))} kg (${peso(c.canal)} lb)${c.pesoIngresoKg?` · ingresó ${peso(c.pesoIngresoKg)} kg`:""}</small></div><div style="flex:0 0 auto;margin-left:auto"><button class="sm" onclick="editarCerdo('${c.id}')">✏️ Editar</button></div></div>
-  ${cuerpo(c)}
-  <div class="acts2" style="margin-top:12px"><button class="sm del" onclick="eliminarSacrificio('${c.id}')">🗑️ Eliminar Sacrificio</button></div></div>`;
-  };
-  /* Cerdo agotado: fila compacta [🐷 Cerdo #1 • 23 de oct. 2026 • Canal 60,4 kg] [👁️ Ver tabla] [✏️ Editar]; la tabla se despliega con «Ver tabla» */
-  const compacta=c=>{
-    const ab=invAbiertos.has(c.id);
-    return `<div class="inv-mini"><div class="im-top"><span class="im-t">🐷 <b>${esc(c.nombre)}</b> • ${esc(fechaFin(c.fecha))} • Canal ${peso(kgDe(c))} kg</span><span class="im-b"><button class="sm" onclick="toggleInvFin('${c.id}')">${ab?"🙈 Ocultar":"👁️ Ver tabla"}</button><button class="sm" onclick="editarCerdo('${c.id}')">✏️ Editar</button></span></div>${ab?`<div class="im-cuerpo">${cuerpo(c)}</div>`:""}</div>`;
-  };
-  let h="";
-  if(!cs.length) h='<div class="card empty">No hay cerdos sacrificados. Toca «➕ Registrar Sacrificio / Despiece» para registrar el primero.</div>';
-  else{
-    h=activos.map(tarjeta).join("");
-    if(!activos.length) h='<div class="card empty">No hay cerdos con carne disponible. Los despieces vendidos al 100% están abajo.</div>';
-    if(fin.length) h+=`<h3 style="margin-top:18px">✅ Despieces vendidos al 100% (${fin.length})</h3><div class="card inv-fin">${fin.sort((a,b)=>String(b.fecha||"").localeCompare(String(a.fecha||""))).map(compacta).join("")}</div>`;
-  }
-  $("inventario").innerHTML=h;
+  ${stockTablaHTML(c,false,"Inicial")}
+  ${piezasTxt(c)}
+  ${bk.length?`<div class="sub" style="margin:10px 0 0">Preventa apartada: ${bk.map(b=>{const a=pvLb(mine,b.k),d=dispBucket(c,b);return `<span class="${a>d+1e-9?"neg":"pos"}">${b.n} ${peso(a)} lb</span>`}).join(" · ")}</div>`:""}
+  ${fal.length?`<div class="alerta" style="margin:12px 0 0">⚠️ Falta carne para la preventa: ${fal.map(x=>`${x.n} (−${peso(x.ap-x.d)} lb)`).join(", ")}</div>`:""}</div>`}).join(""):'<div class="card empty">No hay cerdos sacrificados. Toca «➕ Registrar Sacrificio / Despiece» para registrar el primero.</div>';
 }
 
 /* ===== Ventas (varios cortes por venta) ===== */
 let carrito=[{cerdoId:"",corte:"carne",cant:0,precio:0}];
+let vFlOn=false;
 let vCerdoSel="", vFiltroCerdo=""; let vModo="despiece", vTodas=false, vLista="todas"; /* cerdo elegido en Nueva Venta (obligatorio) y filtro del historial */
 function setCerdoVenta(v){ vCerdoSel=v; renderItems(); }
+function setFlete(on){ vFlOn=!!on; if(!vFlOn) $("vFlete").value=""; calcVenta(); if(vFlOn) $("vFlete").focus(); }
+const fleteVenta = () => vFlOn ? mval("vFlete") : 0;
 function agregarItem(){
   const u=carrito[carrito.length-1]||{};
   carrito.push({cerdoId:u.cerdoId||"",corte:CORTES[carrito.length%CORTES.length][0],cant:0,precio:0});
@@ -2362,7 +2160,8 @@ function renderItems(){
 }
 function calcVenta(){
   carrito.forEach((it,i)=>{const e=$("sub"+i);if(e)e.textContent=money(it.cant*it.precio);});
-  const total=carrito.reduce((a,it)=>a+Math.round(it.cant*it.precio),0); $("vTotal").textContent=money(total);
+  $("vflSi").classList.toggle("act",vFlOn); $("vflNo").classList.toggle("act",!vFlOn); $("vFlBox").style.display=vFlOn?"block":"none";
+  const total=carrito.reduce((a,it)=>a+Math.round(it.cant*it.precio),0)+fleteVenta(); $("vTotal").textContent=money(total);
   const e=$("vEstado").value; $("vAbonoBox").style.display=e==="Abonado"?"block":"none";
   const ab=e==="Pagado"?total:e==="Pendiente"?0:mval("vAbono");
   const sd=Math.max(0,total-ab); const el=$("vSaldo"); el.textContent=money(sd); el.className=sd>0?"neg":"pos";
@@ -2392,12 +2191,14 @@ function guardarVenta(){
   { const m=excesoPresa(carrito,[]); if(m) return toast(m); }   /* stock por pieza: Pierna 1, Brazo 2… */
   const aviso="";
   const items=carrito.map(it=>{const c=D.cerdos.find(x=>x.id===it.cerdoId);return{cerdoId:c.id,cerdoNombre:c.nombre,arete:c.arete||"",corte:it.corte,desc:(it.desc||"").trim(),cantidad:it.cant,precio:it.precio,subtotal:Math.round(it.cant*it.precio),...(vModo!=="caliente"&&it.corte==="carne"&&esSubcarne(it.presa)?{presa:it.presa}:{}),...(vModo==="caliente"?{modo:"caliente",unidad:"kg"}:{modo:"despiece"})};});
-  const total=items.reduce((a,i)=>a+i.subtotal,0),e=$("vEstado").value;
+  const flete=fleteVenta();
+  if(vFlOn&&flete<=0) return toast("Ingresa el valor del flete o elige «Sin flete»");
+  const total=items.reduce((a,i)=>a+i.subtotal,0)+flete,e=$("vEstado").value;
   const ab=e==="Pagado"?total:e==="Pendiente"?0:Math.min(mval("vAbono"),total);
   if(e==="Abonado"&&ab<=0) return toast("Ingresa el valor abonado");
   const f=hoy();
-  guardarDoc("ventas_cerdos",{cliente,telefono:$("vTel").value.trim(),items,total,abonado:ab,abonos:ab>0?[{fecha:f,valor:ab}]:[],fecha:f,creado:Date.now(),...(fechasSacItems(items).length===1?{fechaSacrificio:fechasSacItems(items)[0]}:{})}).then(ok=>{
-    if(ok){["vAbono","vCliente","vTel"].forEach(i=>$(i).value="");$("vEstado").value="Pagado";vCerdoSel="";vModo="despiece";carrito=[{cerdoId:"",corte:"carne",cant:0,precio:0}];renderItems();cerrarForm("mVenta");toast("Venta registrada"+aviso);if(ventaDesde){guardarDoc("preventas_cerdos",{estado:"Despachado"},ventaDesde);ventaDesde=null;}}
+  guardarDoc("ventas_cerdos",{cliente,telefono:$("vTel").value.trim(),items,...(flete>0?{flete}:{}),total,abonado:ab,abonos:ab>0?[{fecha:f,valor:ab}]:[],fecha:f,creado:Date.now(),...(fechasSacItems(items).length===1?{fechaSacrificio:fechasSacItems(items)[0]}:{})}).then(ok=>{
+    if(ok){["vAbono","vCliente","vTel","vFlete"].forEach(i=>$(i).value="");vFlOn=false;$("vEstado").value="Pagado";vCerdoSel="";vModo="despiece";carrito=[{cerdoId:"",corte:"carne",cant:0,precio:0}];renderItems();cerrarForm("mVenta");toast("Venta registrada"+aviso);if(ventaDesde){guardarDoc("preventas_cerdos",{estado:"Despachado"},ventaDesde);ventaDesde=null;}}
   });
 }
 const resumenItems = v => itemsDe(v).map(i=>`${esc(nomItem(i))} ${peso(i.cantidad)} ${uItem(i)}`).join(" · ");
@@ -2523,7 +2324,7 @@ const evDisp = (c,k) => dispCorte(c,k)+ev.orig.filter(i=>i.cerdoId===c.id&&(undC
 function editarVenta(id){
   const v=D.ventas.find(x=>x.id===id); if(!v) return;
   const orig=itemsDe(v);
-  ev={id,orig,cliente:v.cliente||"",tel:v.telefono||"",estado:estado(v),ab:abonado(v),
+  ev={id,orig,flete:v.flete||0,cliente:v.cliente||"",tel:v.telefono||"",estado:estado(v),ab:abonado(v),
     items:orig.map(i=>({cerdoId:i.cerdoId||"",cerdoNombre:i.cerdoNombre||"",arete:i.arete||"",modo:i.modo||"",unidad:i.unidad||"",presa:i.presa||"",legado:i.corte==="carne"&&!i.presa,corte:i.corte,desc:i.desc||"",cant:i.cantidad||0,precio:i.precio||0,total:i.subtotal!=null?i.subtotal:Math.round((i.cantidad||0)*(i.precio||0)),ult:"precio"}))};
   renderEV(); $("modal").classList.add("open");
 }
@@ -2545,6 +2346,7 @@ function renderEV(){
     <div class="full"><label>Total del ítem ($)</label><input class="money" inputmode="numeric" id="evT${i}" value="${it.total>0?miles(it.total):""}" placeholder="0" oninput="evSet(${i},'total',this.value)"></div>
     </div></div>`;}).join("")}
   <button class="btn add" onclick="evAgregar()">+ Agregar otro corte</button>
+  <label>Flete ($) <span class="sub">— déjalo vacío si no hay</span></label><input class="money" inputmode="numeric" id="evFl" value="${ev.flete>0?miles(ev.flete):""}" placeholder="0" oninput="dbn.evTot()">
   <div class="kpi" style="margin-top:12px"><span>Total venta</span><b id="evTotal">$0</b></div>
   <label>Estado de pago</label><select id="evEstado" onchange="evEstado(this.value)">${["Pagado","Abonado","Pendiente"].map(x=>`<option${x===ev.estado?" selected":""}>${x}</option>`).join("")}</select>
   <div id="evAbBox" style="display:${ev.estado==="Abonado"?"block":"none"}"><label>Total abonado ($)</label><input class="money" inputmode="numeric" id="evAb" value="${ev.ab>0?miles(ev.ab):""}" placeholder="0" oninput="dbn.evTot()"></div>
@@ -2567,7 +2369,7 @@ function evSet(i,k,v){
 }
 function evEstado(x){ ev.estado=x; $("evAbBox").style.display=x==="Abonado"?"block":"none"; evTot(); }
 function evTot(){
-  const t=ev.items.reduce((a,it)=>a+it.total,0); $("evTotal").textContent=money(t);
+  ev.flete=mval("evFl"); const t=ev.items.reduce((a,it)=>a+it.total,0)+ev.flete; $("evTotal").textContent=money(t);
   if(ev.estado==="Abonado") ev.ab=mval("evAb");
   const ab=ev.estado==="Pagado"?t:ev.estado==="Pendiente"?0:Math.min(ev.ab,t),sd=Math.max(0,t-ab),e=$("evSaldo");
   e.textContent=money(sd); e.className=sd>0?"neg":"pos";
@@ -2584,10 +2386,10 @@ function evGuardar(){
   }
   const aviso=avisoPresa(ev.items,ev.orig)+avisoStock(Object.entries(ped).map(([key,cant])=>{const [cid,k]=key.split("|"),c=D.cerdos.find(x=>x.id===cid);return {c,k,cant,disp:evDisp(c,k)};}));
   const items=ev.items.map(it=>{const c=D.cerdos.find(x=>x.id===it.cerdoId);return{cerdoId:it.cerdoId,cerdoNombre:c?c.nombre:(it.cerdoId?it.cerdoNombre:""),arete:c?(c.arete||""):(it.cerdoId?it.arete:""),corte:it.corte,desc:(it.desc||"").trim(),cantidad:it.cant,precio:it.precio,subtotal:it.total,...(it.corte==="carne"&&c&&esSubcarne(it.presa)&&!esCaliente(it)?{presa:it.presa}:{}),...(esCaliente(it)?{modo:"caliente",unidad:"kg"}:(it.unidad==="und"?{unidad:"und"}:{}))};});
-  const total=items.reduce((a,i)=>a+i.subtotal,0);
+  const flete=mval("evFl"), total=items.reduce((a,i)=>a+i.subtotal,0)+flete;
   if(ev.estado==="Abonado"&&mval("evAb")<=0) return toast("Ingresa el valor abonado");
   const ab=ev.estado==="Pagado"?total:ev.estado==="Pendiente"?0:Math.min(mval("evAb"),total);
-  const data={cliente,telefono:ev.tel.trim(),items,total,abonado:ab};
+  const data={cliente,telefono:ev.tel.trim(),items,flete,total,abonado:ab};
   const fsE=fechasSacItems(items); if(fsE.length===1) data.fechaSacrificio=fsE[0]; else if(fsE.length>1) data.fechaSacrificio="";
   if(ab!==abonado(v)){
     const lista=(v.abonos||[]).map(a=>({...a})),suma=lista.reduce((a,x)=>a+(x.valor||0),0);
@@ -2610,7 +2412,8 @@ const subItem = i => i.subtotal!=null ? i.subtotal : Math.round((i.cantidad||0)*
 function ventaCerdo(v,cid){
   const its=itemsDe(v), all=its.reduce((a,i)=>a+subItem(i),0), mine=its.filter(i=>i.cerdoId===cid);
   const t=mine.reduce((a,i)=>a+subItem(i),0), sh=all>0?t/all:0;
-  const sal=Math.min(t,Math.round(saldo(v)*sh));
+  const fl=v.flete||0, kf=(all+fl)>0?all/(all+fl):1;   /* el flete no pertenece a ningún cerdo: se excluye del saldo repartido */
+  const sal=Math.min(t,Math.round(saldo(v)*kf*sh));
   return {items:mine,total:t,saldo:sal,abonado:t-sal,mixta:mine.length<its.length};
 }
 function fichasCerdo(elId,sel,fn,txtTodos,lista){
@@ -2711,6 +2514,7 @@ const FONDO={"full": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAU
 (()=>{const st=document.createElement("style"); st.textContent=".rc .sT,.rc .sM,.rc .sB{background-image:url("+FONDO.full+");background-repeat:no-repeat}"; document.head.appendChild(st);})();
 /* ---- Íconos del comprobante (SVG en línea) ---- */
 const SVG={
+  camion:`<svg width="28" height="28" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#4a2511" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h34v30H4z"/><path d="M38 24h12l10 10v10H38z"/><circle cx="16" cy="48" r="6" fill="#fff6e4"/><circle cx="48" cy="48" r="6" fill="#fff6e4"/></svg>`,
   cara:(o)=>`<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M16 34 Q6 10 32 14 Q42 22 38 36Z" fill="${o?"none":"#f4a3b0"}" stroke="${o?"#4a2511":"#c76a7c"}" stroke-width="${o?5:2}" stroke-linejoin="round"/><path d="M84 34 Q94 10 68 14 Q58 22 62 36Z" fill="${o?"none":"#f4a3b0"}" stroke="${o?"#4a2511":"#c76a7c"}" stroke-width="${o?5:2}" stroke-linejoin="round"/><ellipse cx="50" cy="55" rx="35" ry="32" fill="${o?"none":"#fbc3cc"}" stroke="${o?"#4a2511":"#d98a99"}" stroke-width="${o?5:2}"/>${o?`<ellipse cx="50" cy="64" rx="15" ry="11" fill="none" stroke="#4a2511" stroke-width="5"/><circle cx="37" cy="46" r="4" fill="#4a2511"/><circle cx="63" cy="46" r="4" fill="#4a2511"/>`:`<circle cx="27" cy="63" r="6" fill="#f78fa3" opacity=".55"/><circle cx="73" cy="63" r="6" fill="#f78fa3" opacity=".55"/><ellipse cx="37" cy="47" rx="5" ry="7" fill="#2a1a14"/><ellipse cx="63" cy="47" rx="5" ry="7" fill="#2a1a14"/><circle cx="35.5" cy="44" r="2" fill="#fff"/><circle cx="61.5" cy="44" r="2" fill="#fff"/><ellipse cx="50" cy="64" rx="15" ry="11" fill="#f48fa3" stroke="#d6677d" stroke-width="2"/><ellipse cx="44.5" cy="64" rx="2.6" ry="4.5" fill="#a8435a"/><ellipse cx="55.5" cy="64" rx="2.6" ry="4.5" fill="#a8435a"/><path d="M40 79 Q50 87 60 79" fill="none" stroke="#a8435a" stroke-width="2.5" stroke-linecap="round"/>`}</svg>`,
   persona:`<svg width="24" height="24" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="20" r="12" fill="#fff"/><path d="M8 58 Q8 36 32 36 Q56 36 56 58Z" fill="#fff"/></svg>`,
   doc:`<svg width="28" height="28" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#4a2511" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6h26l12 12v40H14z"/><path d="M40 6v12h12"/><path d="M22 32h22M22 44h14"/></svg>`,
@@ -2734,6 +2538,7 @@ function reciboHTML(v){
   <div class="card2"><div class="in">
     <div class="cli">${SVG.persona}<span>Cliente</span><b>${esc(v.cliente)}</b></div>
     ${items}
+    ${(v.flete>0)?fila(SVG.camion,"Flete",money(v.flete)):""}
     ${fila(SVG.doc,"Total",money(v.total),"tot")}
     ${contado?"":`<div class="rw abn"><div class="ic">${SVG.monedas}</div><div class="tx">Abonado</div><div class="am">${money(abonado(v))}</div>${subAb?`<div class="asl">${subAb}</div>`:""}</div>`}
     <div class="sd${pag?" z":""}">${SVG.alcancia(col)}<div class="tx">${pal(pag?"Pagado ✓":"Saldo pendiente")}${pag?`<small>${pal(fCorta(fPago))}</small>`:""}</div><div class="am">${pag?money(v.total):money(s)}</div></div>
@@ -2836,57 +2641,6 @@ function abonosDet(v){
   lista.forEach(a=>{ run-=(a.valor||0); out.push({fecha:a.fecha,valor:a.valor,saldo:Math.max(0,run),txt:"Abono "+fechaNum(a.fecha)+": "+money(a.valor||0)+" | Saldo: "+money(Math.max(0,run))}); });
   return out;
 }
-
-/* ===== Pagos / Deudores: acceso rápido desde la tarjeta VENTAS Y SACRIFICIOS ===== */
-const pgKey = n => String(n||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim().toLowerCase().replace(/\s+/g," ");
-/* Cartera "Por cobrar": ventas con saldo > 0 agrupadas por cliente (la más antigua primero dentro de cada cliente) */
-function carteraPorCobrar(){
-  const m=new Map();
-  [...D.ventas].sort((a,b)=>String(a.fecha||"").localeCompare(String(b.fecha||""))||(a.creado||0)-(b.creado||0)).forEach(v=>{
-    const s=saldo(v); if(s<=0) return;
-    const k=pgKey(v.cliente)||("v"+v.id);
-    if(!m.has(k)) m.set(k,{k,cliente:v.cliente||"Sin nombre",tel:"",ventas:[],saldo:0,total:0,abonado:0});
-    const c=m.get(k); c.ventas.push(v); c.saldo+=s; c.total+=(v.total||0); c.abonado+=abonado(v);
-    if(!c.tel&&v.telefono) c.tel=v.telefono;
-  });
-  return [...m.values()].sort((a,b)=>b.saldo-a.saldo);
-}
-/* Cerdo(s) de las ventas pendientes del cliente (sin repetir): 🐖 Cerdo #1 */
-function pgCerdos(c){
-  const m=new Map();
-  c.ventas.forEach(v=>{ let l=[]; try{ l=cerdosInfoVenta(v); }catch(e){} l.forEach(x=>{ if(x&&x.nombre) m.set(x.id||x.nombre,x.nombre); }); });
-  return m.size?[...m.values()].map(n=>`<span class="tag cerdo">🐖 ${esc(n)}</span>`).join(""):`<span class="tag cerdo">🐖 Sin cerdo</span>`;
-}
-function abrirPagos(){
-  $("mPagos").classList.add("open"); renderPagos();
-  const sh=$("mPagos").querySelector(".sheet"); if(sh) sh.scrollTop=0;
-}
-function renderPagos(){
-  try{
-    const md=$("mPagos"); if(!md||!md.classList.contains("open")) return;   /* solo se pinta con el modal abierto */
-    const l=carteraPorCobrar(), tot=l.reduce((a,c)=>a+c.saldo,0);
-    $("pgSum").innerHTML=`<div><span>Clientes con saldo</span><b>${l.length}</b></div><div><span>Total por cobrar</span><b class="${tot>0?"neg":""}">${money(tot)}</b></div>`;
-    $("pgLista").innerHTML=l.length?l.map(c=>{
-      const ult=c.ventas[c.ventas.length-1], v0=c.ventas[0];
-      const det=c.ventas.length>1
-        ?`${c.ventas.length} ventas pendientes · la más antigua ${esc(fechaTxt(v0.fecha))}<br>Total ${money(c.total)} · Abonado ${money(c.abonado)}`
-        :`Venta del ${esc(fechaTxt(ult.fecha))}<br>Total ${money(c.total)} · Abonado ${money(c.abonado)}`;
-      return `<div class="pg-it"><div class="pg-top"><b class="pg-n">${esc(c.cliente)}</b><span class="pg-c">${pgCerdos(c)}</span><span class="pg-s">Saldo: ${money(c.saldo)}</span></div>
-  <small class="pg-d">${det}</small>
-  <div class="pg-acts"><button class="pg-ab" data-v="${esc(v0.id)}" onclick="pagosAbonar(this.dataset.v)">💵 Registrar Abono</button><button class="pg-wa" data-k="${esc(c.k)}" onclick="pagosWA(this.dataset.k)">💬 WhatsApp</button></div></div>`;
-    }).join(""):'<div class="pg-vacio">🎉 No hay saldos pendientes.<br>Todos los clientes están al día.</div>';
-  }catch(e){}
-}
-/* Abona de inmediato: abre el formulario de abono de la venta pendiente más antigua del cliente (el modal de Pagos queda detrás y se actualiza al guardar) */
-function pagosAbonar(id){ abrirAbono(id); }
-/* Recordatorio / cuenta de cobro por WhatsApp (texto) con el saldo total del cliente */
-function pagosWA(k){
-  const c=carteraPorCobrar().find(x=>x.k===k); if(!c) return toast("Este cliente ya no tiene saldo pendiente");
-  const det=c.ventas.map(v=>`• ${fechaTxt(v.fecha)}: total ${money(v.total)} · abonado ${money(abonado(v))} · saldo ${money(saldo(v))}`).join("\n");
-  const t=`🐖 *Cuenta de cobro*\nHola ${c.cliente}, te recordamos que tienes un saldo pendiente de *${money(c.saldo)}*.\n\n*Detalle:*\n${det}\n\n*Total a pagar: ${money(c.saldo)}*\n\nCuando puedas, por favor realiza tu pago. ¡Gracias por tu compra! 🙏`;
-  let tel=(c.tel||"").replace(/\D/g,""); if(tel.length===10) tel="57"+tel;
-  window.open((tel?`https://wa.me/${tel}`:"https://wa.me/")+"?text="+encodeURIComponent(t),"_blank");
-}
 /* ---- Abonar desde la tarjeta del cliente ---- */
 let abonoId=null;
 function abrirAbono(id){
@@ -2938,7 +2692,7 @@ function borrarVenta(id){ eliminarVenta(id); }
 function textoWA(v){
   const s=saldo(v);
   const det=itemsDe(v).map(i=>`• ${nomItem(i)}: ${peso(i.cantidad)} ${uItem(i)} x ${money(i.precio)} = ${money(Math.round((i.cantidad||0)*(i.precio||0)))}`).join("\n");
-  return `🐖 *Comprobante de venta*\nCliente: ${v.cliente}\nFecha: ${fechaTxt(v.fecha)}${fechasSacVenta(v).length?`\nSacrificio: ${fechasSacVenta(v).map(fechaTxt).join(" / ")}`:""}\n\n*Detalle:*\n${det}\n\n*Total: ${money(v.total)}*\nAbonado: ${money(abonado(v))}${abonosDet(v).length?"\n"+abonosDet(v).map(a=>"  • "+a.txt).join("\n"):""}\n*Saldo pendiente: ${s<=0?"$0 (PAGADO ✓)":money(s)}*\n\n¡Gracias por su compra!`;
+  return `🐖 *Comprobante de venta*\nCliente: ${v.cliente}\nFecha: ${fechaTxt(v.fecha)}${fechasSacVenta(v).length?`\nSacrificio: ${fechasSacVenta(v).map(fechaTxt).join(" / ")}`:""}\n\n*Detalle:*\n${det}${v.flete>0?`\n🚚 Flete: ${money(v.flete)}`:""}\n\n*Total: ${money(v.total)}*\nAbonado: ${money(abonado(v))}${abonosDet(v).length?"\n"+abonosDet(v).map(a=>"  • "+a.txt).join("\n"):""}\n*Saldo pendiente: ${s<=0?"$0 (PAGADO ✓)":money(s)}*\n\n¡Gracias por su compra!`;
 }
 /* ---- Compartir el comprobante como imagen PNG (html2canvas + Web Share API) ---- */
 let waBusy=false, waImg=null;
@@ -3523,7 +3277,7 @@ function guardarVentaPV(){
 }
 function textoPV(p){
   const det=(p.items||[]).map(i=>{const q=pvCant(p,i); return `• ${pvNombre(i)}${esPresa(i)?" (presa)":""}: ${esPresa(i)&&!(q>0)?"peso por definir en despiece":peso(q)+" lb"}`;}).join("\n");
-  return `🐖 *Encargo / Preventa*\nCliente: ${p.cliente}\nFecha: ${fechaTxt(p.fecha)}${p.cerdo?`\nCerdo: ${cerdoTxt(p.cerdo)}`:""}${p.fechaSacrificio?`\nSacrificio ${hoy()>p.fechaSacrificio?"realizado":"programado"}: ${fechaTxt(p.fechaSacrificio)}`:""}\n\n*Detalle:*\n${det}\n\nEstado: ${p.estado==="Despachado"?"Despachado / Entregado":"Apartado"}\n\n¡Gracias por apartar con nosotros!`;
+  return `🐖 *Encargo / Preventa*\nCliente: ${p.cliente}\nFecha: ${fechaTxt(p.fecha)}${p.cerdo?`\nCerdo: ${cerdoTxt(p.cerdo)}`:""}${p.fechaSacrificio?`\nSacrificio programado: ${fechaTxt(p.fechaSacrificio)}`:""}\n\n*Detalle:*\n${det}\n\nEstado: ${p.estado==="Despachado"?"Despachado / Entregado":"Apartado"}\n\n¡Gracias por apartar con nosotros!`;
 }
 async function enviarPV(id){
   const p=D.preventas.find(x=>x.id===id); if(!p) return;
@@ -3709,28 +3463,11 @@ function quitarProgSac(nombre){
   bt.commit().catch(err=>toast("Error nube: "+err.code));
   renderAll(); toast("Programación quitada · "+nombre);
 }
-/* Estado del sacrificio: "Realizado" si el cerdo ya fue procesado/sacrificado o su fecha ya pasó; "Programado" solo si la fecha es hoy o futura y sigue pendiente */
-function sacRealizado(e,f){
-  if(pvCierre(e.nombre,e.arete)==="procesado") return true;
-  return !!f&&hoy()>f;
-}
-/* Etiqueta única por fecha: pasó → ✅ Realizado · mismo día → 🔴 Preventa cerrada · futura → 🟢 Preventa abierta • 🕒 Programado */
-function sacEstadoTxt(e,f){
-  if(sacRealizado(e,f)) return "✅ Realizado";
-  if(hoy()>=f) return "🔴 Preventa cerrada";
-  return "🟢 Preventa abierta • 🕒 Programado";
-}
 function renderProgSac(){
   const box=$("pvProgLista"); if(!box) return;
-  const todos=plantelCerdos().map(e=>({e,f:sacProgDe(e.nombre)})).filter(x=>x.f);
-  const prog=todos.filter(x=>!sacRealizado(x.e,x.f)).sort((a,b)=>a.f.localeCompare(b.f));      /* pendientes: el más próximo primero */
-  const real=todos.filter(x=>sacRealizado(x.e,x.f)).sort((a,b)=>b.f.localeCompare(a.f));       /* realizados: el más reciente primero */
-  const fila=({e,f})=>{ const c=pvCierre(e.nombre,e.arete);
-    return `<div class="row"><div><b>${esc(e.nombre)}</b>${e.arete?` <small>Arete ${esc(e.arete)}</small>`:""}<small>📅 ${esc(fechaTxt(f))} • ${sacEstadoTxt(e,f)}</small>${(()=>{const d=sacProgDatos(e.nombre);return d&&(d.costo>0||d.matarife)?`<small>🔪 ${esc([d.costo>0?money(d.costo):"",d.matarife||""].filter(Boolean).join(" · "))}</small>`:"";})()}</div>${c==="procesado"?"":`<span style="display:flex;gap:6px;flex-wrap:wrap"><button class="sm pri" data-n="${esc(e.nombre)}" onclick="abrirSacrificioDe(this.dataset.n)">🔪 Registrar</button><button class="sm del" data-n="${esc(e.nombre)}" onclick="quitarProgSac(this.dataset.n)">Quitar</button></span>`}</div>`; };
-  box.innerHTML=prog.length?prog.map(fila).join(""):'<div class="empty">Aún no hay sacrificios programados.</div>';
-  const cr=$("pvRealCard"), br=$("pvRealLista");
-  if(cr) cr.style.display=real.length?"":"none";
-  if(br) br.innerHTML=real.map(fila).join("");
+  const l=plantelCerdos().map(e=>({e,f:sacProgDe(e.nombre)})).filter(x=>x.f).sort((a,b)=>a.f.localeCompare(b.f));
+  box.innerHTML=l.length?l.map(({e,f})=>{ const c=pvCierre(e.nombre,e.arete);
+    return `<div class="row"><div><b>${esc(e.nombre)}</b>${e.arete?` <small>Arete ${esc(e.arete)}</small>`:""}<small>📅 ${esc(fechaTxt(f))} · ${c?"🔴 Preventa cerrada":"🟢 Preventa abierta"}</small>${(()=>{const d=sacProgDatos(e.nombre);return d&&(d.costo>0||d.matarife)?`<small>🔪 ${esc([d.costo>0?money(d.costo):"",d.matarife||""].filter(Boolean).join(" · "))}</small>`:"";})()}</div>${c==="procesado"?"":`<span style="display:flex;gap:6px;flex-wrap:wrap"><button class="sm pri" data-n="${esc(e.nombre)}" onclick="abrirSacrificioDe(this.dataset.n)">🔪 Registrar</button><button class="sm del" data-n="${esc(e.nombre)}" onclick="quitarProgSac(this.dataset.n)">Quitar</button></span>`}</div>`; }).join(""):'<div class="empty">Aún no hay sacrificios programados.</div>';
 }
 /* Fecha de sacrificio por cerdo: auto-llenado desde los encargos abiertos del mismo cerdo */
 let fechaAuto=false;
@@ -3929,8 +3666,7 @@ function sacLigado(x,e){
 function cuotaIns(x,e,pl){
   const l=sacLigado(x,e); if(l) return l.mio?{f:1/l.n,n:l.n}:null;
   const A=activosIns(pl,x); if(!A.some(q=>q.key===e.key)) return null;   /* Fecha_Gasto >= sacrificio: cuota $0 */
-  const n=A.length||1, g=ajusteSobrante(e,pl).neto.get(x);   /* cuota NETA del sobrante: (compra − sobrante) / cerdos vivos */
-  return {f:1/n,n,fk:(g?g.gk:1)/n,fm:(g?g.gm:1)/n};
+  const n=A.length||1; return {f:1/n,n};
 }
 /* Inversión asignada: costo de su lechón + su cuota de cada compra de alimento (en partes iguales entre los cerdos activos ese día,
    sin sumar las compras del día de su sacrificio ni las posteriores) */
@@ -3969,31 +3705,20 @@ const restoAlim = (c,cat) => cat==="Bore" ? Math.max(+c.boreRestanteKg||0,0) : (
    El restante acumulado nunca supera lo comprado hasta esa fecha. */
 function restantesAlim(cat){
   const T=CATS_ALIM.find(t=>t.cat===cat), compras=[], ev=[], ses=[]; let acum=0;
-  D.insumos.forEach(x=>{ if(conceptoIns(x)===cat){ const kg=T.kgDe(x); compras.push({x,f:fISO(x.fecha),cr:+x.creado||0,kg,quedan:kg,costo:(x.costo||0)+(x.flete||0)}); } });
+  D.insumos.forEach(x=>{ if(conceptoIns(x)===cat) compras.push({f:fISO(x.fecha),cr:+x.creado||0,kg:T.kgDe(x),costo:(x.costo||0)+(x.flete||0)}); });
   /* Cerdos con restante, en orden de fecha y de registro; los registrados con pocos minutos de diferencia el mismo día forman UN evento de sacrificio */
   D.cerdos.map(c=>({c,r:restoAlim(c,cat)})).filter(o=>o.r>0)
     .sort((a,b)=>(fISO(a.c.fecha)||"9999-12-31").localeCompare(fISO(b.c.fecha)||"9999-12-31")||(+a.c.creado||0)-(+b.c.creado||0))
     .forEach(o=>{
       const k=fISO(o.c.fecha)||"9999-12-31", t=+o.c.creado||0, u=ses[ses.length-1];
       if(u&&u.key===k&&(t===0||u.tMax===0||t-u.tMax<=TOL_SESION)){ u.r+=o.r; u.tMax=Math.max(u.tMax,t); if(t>0) u.tMin=u.tMin>0?Math.min(u.tMin,t):t; }
-      else ses.push({key:k,r:o.r,tMin:t,tMax:t,nombres:[],ids:[]});
-      { const w=ses[ses.length-1]; w.nombres.push(o.c.nombre); w.ids.push(o.c.id); }   /* quién dejó el sobrante */
+      else ses.push({key:k,r:o.r,tMin:t,tMax:t});
     });
   ses.forEach(u=>{
-    /* compras hechas HASTA el momento del sacrificio: fechas anteriores + las del mismo día registradas antes de la matanza */
-    const hasta=compras.filter(q=>q.f<u.key||(q.f===u.key&&(!(q.cr>0&&u.tMax>0)||q.cr<=u.tMax)));
-    const kg=hasta.reduce((a,q)=>a+q.kg,0);
+    let kg=0,costo=0;   /* total comprado HASTA el momento del sacrificio: fechas anteriores + las del mismo día registradas antes de la matanza */
+    compras.forEach(q=>{ if(q.f<u.key||(q.f===u.key&&(!(q.cr>0&&u.tMax>0)||q.cr<=u.tMax))){ kg+=q.kg; costo+=q.costo; } });
     const rest=Math.min(u.r,Math.max(kg-acum,0));
-    if(rest>0){
-      /* El sobrante es lo que quedó de las compras MÁS RECIENTES: consumo neto = compra − sobrante, valorado al precio de esa compra (kg normalizados a kilos) */
-      const tomas=[]; let falta=rest, costo=0;
-      hasta.slice().sort((a,b)=>b.f.localeCompare(a.f)||b.cr-a.cr).forEach(q=>{
-        if(falta<=1e-9||q.quedan<=1e-9) return;
-        const tk=Math.min(q.quedan,falta); q.quedan-=tk; falta-=tk;
-        const c=q.kg>0?tk*(q.costo/q.kg):0; costo+=c; tomas.push({x:q.x,kg:tk,costo:c});
-      });
-      ev.push({fecha:u.key==="9999-12-31"?"":u.key,key:u.key,tMin:u.tMin,tMax:u.tMax,nombres:u.nombres,ids:u.ids,kg:rest,costo,tomas}); acum+=rest;
-    }
+    if(rest>0){ ev.push({fecha:u.key==="9999-12-31"?"":u.key,key:u.key,tMin:u.tMin,tMax:u.tMax,kg:rest,costo:kg>0?rest*(costo/kg):0}); acum+=rest; }
   });
   return ev;
 }
@@ -4003,52 +3728,17 @@ const vivoEnCorte = (q,ev) => {
   const fs=fISO(f); if(ev.key<fs) return true; if(ev.key>fs) return false;
   const tq=+q.c.creado||0; return !(tq>0&&ev.tMin>0)||tq>=ev.tMin-TOL_SESION;
 };
-/* ¿El cerdo q sigue en ceba DESPUÉS del evento de sacrificio ev? (los sacrificados en ese mismo evento no reciben sobrante) */
-const sobreviveCorte = (q,ev) => {
-  if(q.c&&ev.ids&&ev.ids.includes(q.c.id)) return false;
-  const f=q.c&&q.c.fecha; if(!f||!ev.key) return true;
-  const fs=fISO(f); if(ev.key<fs) return true; if(ev.key>fs) return false;
-  const tq=+q.c.creado||0; return tq>0&&ev.tMax>0&&tq>ev.tMax+TOL_SESION;
-};
-/* ===== Reparto del SOBRANTE (Concentrado / Bore) entre el cerdo sacrificado y los cerdos que siguen vivos =====
-   Todo en KILOS (1 @ = 12,5 kg; 1 bulto = 40 kg). Evento de sacrificio con n cerdos vivos y sobrante S sacado de la(s) compra(s) más reciente(s):
-   · Consumo neto del lote = compra − S  →  cuota de cada cerdo vivo en ese corte (incluido el sacrificado) = (compra − S) / n, al precio de esa compra.
-   · Los S kg quedan como inventario activo y pasan, en partes iguales, a los ns cerdos que SIGUEN vivos: cada uno asume S/ns en vez de S/n.
-   El ajuste se hace DENTRO del mismo renglón de la compra (kg y $ ya netos): nunca hay renglones negativos ni renglones de «sobrante traspasado».
-   El cerdo sacrificado queda congelado: solo cuentan compras y cortes hasta su sacrificio. Total conservado: Σ cuotas = compra.
-   Devuelve: items (siempre vacío; se conserva por compatibilidad), total/kg/totalC/totalB/boreKg (variación NETA de $ y kg del cerdo por el sobrante),
-   restC/restB (kg que se le descuentan), recC/recB (kg que asume del cerdo sacrificado) y neto: Map compra → {gk,gm} (factor neto de kg y de $ de su cuota). */
 function ajusteSobrante(e,pl){
-  pl=pl||plantelCerdos(); const neto=new Map();
-  let total=0,totalC=0,totalB=0,kgC=0,kgB=0,restC=0,restB=0,recC=0,recB=0;
+  pl=pl||plantelCerdos(); const items=[]; let total=0,totalC=0,totalB=0,kgC=0,kgB=0;
   ["Concentrado","Bore"].forEach(cat=>{
-    const T=CATS_ALIM.find(t=>t.cat===cat), mias=new Map();
-    D.insumos.forEach(x=>{   /* compras de esta categoría que le tocan al cerdo: su cuota = compra / cerdos vivos ese día */
-      if(conceptoIns(x)!==cat) return; const A=activosIns(pl,x); if(!A.some(q=>q.key===e.key)) return;
-      const n=A.length||1, k=T.kgDe(x)/n, m=((x.costo||0)+(x.flete||0))/n; mias.set(x,{k,m,kk:k,mm:m});
-    });
     restantesAlim(cat).forEach(ev=>{
-      const A=pl.filter(q=>vivoEnCorte(q,ev)); if(!A.some(q=>q.key===e.key)) return;   /* ya estaba sacrificado antes de ese corte: no le toca */
-      const n=A.length||1, S=A.filter(q=>sobreviveCorte(q,ev)), ns=S.length, vive=S.some(q=>q.key===e.key);
-      (ev.tomas||[]).forEach(t=>{
-        const L=mias.get(t.x); if(!L||!(L.k>0)) return; const pk=L.m/L.k;              /* precio por kg de esa compra */
-        const dK=Math.min(t.kg/n,L.kk); L.kk-=dK; L.mm-=dK*pk;                          /* lo que NO consumió: (compra − sobrante) / n */
-        total-=dK*pk; if(cat==="Bore"){ totalB-=dK*pk; kgB-=dK; restB+=dK; } else { totalC-=dK*pk; kgC-=dK; restC+=dK; }
-        if(vive&&ns>0){                                                                  /* hereda el inventario sobrante: S / cerdos vivos */
-          const aK=t.kg/ns; L.kk+=aK; L.mm+=aK*pk;
-          total+=aK*pk; if(cat==="Bore"){ totalB+=aK*pk; kgB+=aK; recB+=aK; } else { totalC+=aK*pk; kgC+=aK; recC+=aK; }
-        }
-      });
+      const A=pl.filter(q=>vivoEnCorte(q,ev)); if(!A.some(q=>q.key===e.key)) return;   /* el cerdo ya estaba sacrificado antes de ese corte: no le toca */
+      const n=A.length||1, m=-ev.costo/n, km=-ev.kg/n;                                    /* parte del restante que se le descuenta a cada cerdo vivo en esa fecha */
+      items.push({fecha:ev.fecha,cat,monto:m,kg:Math.abs(km),kgNeto:km}); total+=m;
+      if(cat==="Bore"){ totalB+=m; kgB+=km; } else { totalC+=m; kgC+=km; }
     });
-    mias.forEach((L,x)=>neto.set(x,{gk:L.k>0?L.kk/L.k:1,gm:L.m>0?L.mm/L.m:1}));
   });
-  return {items:[],total,kg:kgC,totalC,totalB,boreKg:kgB,restC,restB,recC,recB,neto};   /* kg = concentrado neto · boreKg = bore neto */
-}
-/* Renglón de compra del cerdo ya NETO de sobrante (misma compra, kg y $ reducidos); devuelve el detalle listo para imprimir */
-function detInsumoNeto(x,q){
-  const fk=q.fk!=null?q.fk:q.f, fm=q.fm!=null?q.fm:q.f;
-  const d=detInsumo(x,fk,Math.abs(fk-q.f)>1e-9?1:q.n);   /* con sobrante la cantidad es decimal (0,12 bultos), no «1/7 bulto» */
-  d.monto=((x.costo||0)+(x.flete||0))*fm; return d;
+  return {items,total,kg:kgC,totalC,totalB,boreKg:kgB};   /* kg = concentrado (compatibilidad) · boreKg = bore */
 }
 /* Consumo físico de alimento SIN mezclar unidades:
    · conc = Concentrado (Comercial/Levante/Engorde): bultos × KG_BULTO_CONC → kg y bultos (el sobrante trasladado también es concentrado)
@@ -4072,8 +3762,8 @@ function liquidarInsumosCerdo(e,pl){
   });
   const aj=ajusteSobrante(e,pl);
   R.Concentrado.bruto=R.Concentrado.kg; R.Bore.bruto=R.Bore.kg;                              /* lo comprado/asignado antes del corte */
-  R.Concentrado.rest=aj.restC;  R.Bore.rest=aj.restB;                /* sobrante / restante que se le resta */
-  R.Concentrado.rec=aj.recC;    R.Bore.rec=aj.recB;                  /* sobrante recibido de otros cerdos */
+  R.Concentrado.rest=Math.max(-aj.kg,0);  R.Bore.rest=Math.max(-aj.boreKg,0);                /* sobrante / restante que se le resta */
+  R.Concentrado.rec=Math.max(aj.kg,0);    R.Bore.rec=Math.max(aj.boreKg,0);                  /* sobrante recibido de otros cerdos */
   R.Concentrado.kg+=aj.kg; R.Concentrado.costo+=aj.totalC;
   R.Bore.kg+=aj.boreKg;    R.Bore.costo+=aj.totalB;
   return R;
@@ -4532,11 +4222,10 @@ function entradasInversion(){
   const promDe=l=>l.pesoPromKg!=null?l.pesoPromKg:(l.pesoProm!=null?l.pesoProm/2:((l.pesoTotalKg||0)/Math.max(l.cantidad||1,1)));
   const catIns=x=>{ const c=conceptoIns(x); return c==="Concentrado"?"Concentrado":c==="Bore"?"Bore":c==="Fletes"?"Fletes":c===C_SAC?"Sac":"Med"; };
   const E=[];
-  const addIns=(x,f,n,fm,f0)=>{   /* f = fracción de kg, fm = fracción de $ (netas del sobrante); f0 = cuota sin sobrante */
-    if(fm==null) fm=f; const nn=(f0!=null&&Math.abs(f-f0)>1e-9)?1:n;
-    const cat=catIns(x), a=detInsumo(x,f,nn), b=detInsumo({...x,flete:0},f,nn);
-    const compra=((x.costo||0)+(x.flete||0))*fm;
-    E.push({fecha:x.fecha,cat,bul:cat==="Concentrado"?(x.bultos||0)*f:0,kgB:cat==="Bore"?(x.kilos||0)*f:0,tit:a.tit,prov:a.prov,unit:a.unitD,unitEx:b.unit,quien:a.quien,cerd:cat==="Sac"?(x.bultos||0)*f:0,costo:cat==="Fletes"?0:(x.costo||0)*fm,flete:cat==="Fletes"?compra:(x.flete||0)*fm,creado:x.creado||0,fleteResp:respFlete(x),fleteTit:cat==="Fletes"?a.tit:"Flete • "+a.tit.split(" • ")[0]});
+  const addIns=(x,f,n)=>{
+    const cat=catIns(x), a=detInsumo(x,f,n), b=detInsumo({...x,flete:0},f,n);
+    const compra=((x.costo||0)+(x.flete||0))*f;
+    E.push({fecha:x.fecha,cat,bul:cat==="Concentrado"?(x.bultos||0)*f:0,kgB:cat==="Bore"?(x.kilos||0)*f:0,tit:a.tit,prov:a.prov,unit:a.unitD,unitEx:b.unit,quien:a.quien,cerd:cat==="Sac"?(x.bultos||0)*f:0,costo:cat==="Fletes"?0:(x.costo||0)*f,flete:cat==="Fletes"?compra:(x.flete||0)*f,creado:x.creado||0,fleteResp:respFlete(x),fleteTit:cat==="Fletes"?a.tit:"Flete • "+a.tit.split(" • ")[0]});
   };
   if(!ez){
     lotes.forEach(l=>{ const n=l.cantidad||0, c=l.valor||0, fl=l.flete||0, kg=l.pesoTotalKg!=null?l.pesoTotalKg:promDe(l)*n;
@@ -4548,8 +4237,8 @@ function entradasInversion(){
     if(!g){ const N=Math.max(pl.length,1); g={valor:pigs.reduce((a,x)=>a+x.valor,0)/N,flete:pigs.reduce((a,x)=>a+x.flete,0)/N,kg:pigs.reduce((a,x)=>a+x.kg,0)/Math.max(pigs.length,1)}; }
     let ini=null,k=0; for(const l of lotes){ const n=l.cantidad||0; if(ez.idx>=k&&ez.idx<k+n){ ini=l; break; } k+=n; }
     E.push({fecha:ini?ini.fecha:"",cat:"Lechones",n:1,kg:g.kg,tit:"1 lechón • "+peso(g.kg)+" kg",prov:ini?provCorto(ini.proveedor):"",unit:g.flete>0?desgFlete("Lechón",g.valor,g.flete):money(R(g.valor))+"/lechón",unitEx:money(R(g.valor))+"/lechón",costo:g.valor,flete:g.flete,creado:ini?ini.creado||0:0,fleteTit:"Flete lechón"});
-    D.insumos.forEach(x=>{ const q=cuotaIns(x,ez,pl); if(q) addIns(x,q.fk!=null?q.fk:q.f,q.n,q.fm!=null?q.fm:q.f,q.f); });
-    ajusteSobrante(ez,pl).items.forEach(it=>E.push({fecha:it.fecha,cat:it.cat,bul:it.cat==="Concentrado"?it.kg/KG_BULTO_CONC:0,kgB:it.cat==="Bore"?it.kg:0,tit:it.tit,prov:"",unit:it.unit,unitEx:it.unit,costo:it.monto,flete:0,creado:0,fleteTit:""}));   /* sobrante recibido: solo importes positivos */
+    D.insumos.forEach(x=>{ const q=cuotaIns(x,ez,pl); if(q) addIns(x,q.f,q.n); });
+    ajusteSobrante(ez,pl).items.forEach(it=>E.push({fecha:it.fecha,cat:it.cat,bul:it.cat==="Concentrado"?it.kgNeto/KG_BULTO_CONC:0,kgB:it.cat==="Bore"?it.kgNeto:0,tit:(it.cat==="Bore"?"Bore restante descontado":"Concentrado sobrante descontado"),prov:"",unit:peso(it.kg)+" kg restantes (cuota del cerdo)",unitEx:peso(it.kg)+" kg restantes (cuota del cerdo)",costo:it.monto,flete:0,creado:0,fleteTit:""}));
   }
   return {ez,E,vacio:!D.lotes.length&&!D.insumos.length};
 }
@@ -5042,12 +4731,12 @@ function datosDetalleCerdo(orden){
   const lotes=[...D.lotes].sort((a,b)=>(a.fecha||"").localeCompare(b.fecha||"")||(a.creado||0)-(b.creado||0));
   const promDe=l=>l.pesoPromKg!=null?l.pesoPromKg:(l.pesoProm!=null?l.pesoProm/2:((l.pesoTotalKg||0)/Math.max(l.cantidad||1,1)));
   let ini=null,k=0; for(const l of lotes){ const n=l.cantidad||0; if(ez.idx>=k&&ez.idx<k+n){ ini={l,kg:(l.animales&&l.animales[ez.idx-k]&&l.animales[ez.idx-k].kg)||promDe(l)}; break; } k+=n; }
-  const ents=[...D.insumos].sort((a,b)=>(a.fecha||"").localeCompare(b.fecha||"")||(a.creado||0)-(b.creado||0)).map(x=>{ const q=cuotaIns(x,ez,pl); return q?detInsumoNeto(x,q):null; }).filter(Boolean)
-    .concat(ajusteSobrante(ez,pl).items.map(it=>({fecha:it.fecha,tit:it.tit,prov:"",unit:it.unit,monto:it.monto,bul:it.cat==="Concentrado"?it.kg/KG_BULTO_CONC:0})))
+  const ents=[...D.insumos].sort((a,b)=>(a.fecha||"").localeCompare(b.fecha||"")||(a.creado||0)-(b.creado||0)).map(x=>{ const q=cuotaIns(x,ez,pl); return q?detInsumo(x,q.f,q.n):null; }).filter(Boolean)
+    .concat(ajusteSobrante(ez,pl).items.map(it=>({fecha:it.fecha,tit:(it.cat==="Bore"?"Bore restante descontado":"Concentrado sobrante descontado"),prov:"",unit:peso(it.kg)+" kg restantes (cuota del cerdo)",monto:it.monto,bul:0})))
     .sort((a,b)=>(a.fecha||"").localeCompare(b.fecha||""));
   if(orden==="desc") ents.reverse(); /* más reciente primero */
   const mr=ents.map(e=>Math.round(e.monto)), dif=iv.alimento-mr.reduce((a,x)=>a+x,0);
-  if(ents.length&&dif) repartirResiduo(mr,ents.map(e=>e.monto),dif);   /* el residuo no toca los gastos directos enteros (sacrificio $70.000) */
+  if(ents.length&&dif){ let mi=0; mr.forEach((v,i)=>{ if(v>mr[mi]) mi=i; }); mr[mi]+=dif; }
   const fila=(t,sub,a,c)=>`<div class="r${c?" "+c:""}"><span class="t mw"><span>${palabras(t)}</span>${sub?`<small>${palabras(sub)}</small>`:""}</span><span class="a">${a}</span></div>`;
   const filaB=(t,sub,a,c)=>({d:{k:"fila",t,sub,a,c},html:fila(t,sub,a,c)});
   const B=[];
@@ -5086,7 +4775,7 @@ function datosDetalleLote(orden){
   const fi=ins.map(x=>{ const e=detInsumo(x,1,1); return {tit:e.tit,sub:[fechaAbrevGuion(e.fecha),e.prov,e.unit].filter(Boolean).join(" • "),monto:e.monto}; });
   if(orden==="desc"){ fl.reverse(); fi.reverse(); } /* más reciente primero (lechones y alimento/insumos) */
   const todas=fl.concat(fi), mr=todas.map(e=>R(e.monto)), exacto=R(todas.reduce((a,e)=>a+e.monto,0)), dif=exacto-mr.reduce((a,x)=>a+x,0);
-  if(todas.length&&dif) repartirResiduo(mr,todas.map(e=>e.monto),dif);
+  if(todas.length&&dif){ let mi=0; mr.forEach((v,i)=>{ if(v>mr[mi]) mi=i; }); mr[mi]+=dif; }
   const vL=mr.slice(0,fl.length).reduce((a,x)=>a+x,0), vI=mr.slice(fl.length).reduce((a,x)=>a+x,0), total=vL+vI;
   const n=fl.reduce((a,e)=>a+e.n,0), kg=fl.reduce((a,e)=>a+e.kg,0);
   const B=[];
@@ -5115,22 +4804,11 @@ function compartirDetalleLote(orden){
 /* ===== Libro Contable Unificado de Inversiones: UNA tabla cronológica (lechón + concentrado + bore + fletes + insumos) + resumen por categoría ===== */
 const LB_EMO={"Lechón":"🐖","Concentrado":"🥣","Bore":"🌿","Flete":"🚚","Insumos / Medicina":"💊"};
 const pegarUn = t => String(t).replace(/(\d) (kg|lb|@|bultos?|lechones|lechón|viajes?|cerdos?)/g,"$1\u00a0$2"); /* número y unidad nunca se parten */
-/* Residuo de redondeo (método del resto mayor): los pesos que faltan o sobran para que las filas sumen el total se reparten SOLO entre las filas
-   prorrateadas (las que traen decimales, p. ej. $13.428,57) y, una a una, a las que más se redondearon en contra. Los gastos directos de valor
-   entero (mano de obra de sacrificio $70.000, fletes, etc.) nunca se tocan: quedan exactos. vals = enteros ya redondeados (se modifican); montos = valores sin redondear. */
-function repartirResiduo(vals,montos,dif){
-  if(!dif||!vals.length) return;
-  let c=vals.map((_,i)=>i).filter(i=>Math.abs(montos[i]-Math.round(montos[i]))>1e-6);   /* filas con decimales = prorrateadas */
-  if(!c.length) c=vals.map((_,i)=>i);                                                    /* sin prorrateos: único caso en que se reparte entre todas */
-  const sg=dif>0?1:-1;
-  c.sort((a,b)=>sg*((montos[b]-vals[b])-(montos[a]-vals[a])));                          /* primero la que más se redondeó en contra */
-  for(let k=0,r=Math.abs(dif);r>0;k++,r--) vals[c[k%c.length]]+=sg;
-}
-/* Redondeo exacto: cada fila con Math.round(); el residuo decimal se reparte solo entre las filas prorrateadas (ver repartirResiduo), así las filas suman el total sin alterar los gastos directos */
+/* Redondeo exacto: cada fila con Math.round(); el residuo decimal se absorbe en la fila de insumos más grande, así las filas suman el total */
 function libroRedondear(E,objIns){
   const R=Math.round; E.forEach(e=>{ e.v=R(e.monto); });
   const I=E.filter(e=>e.cat!=="Lechón"), dif=objIns-I.reduce((a,e)=>a+e.v,0);
-  if(I.length&&dif){ const v=I.map(e=>e.v); repartirResiduo(v,I.map(e=>e.monto),dif); I.forEach((e,i)=>{ e.v=v[i]; }); }
+  if(I.length&&dif){ let mi=I[0]; I.forEach(e=>{ if(e.v>mi.v) mi=e; }); mi.v+=dif; }
 }
 function libroTotales(E){
   const T={lech:0,nL:0,conc:0,kgC:0,bore:0,kgB:0,fi:0,total:0};
@@ -5165,8 +4843,8 @@ function datosLibroContable(orden){
     const promDe=l=>l.pesoPromKg!=null?l.pesoPromKg:(l.pesoProm!=null?l.pesoProm/2:((l.pesoTotalKg||0)/Math.max(l.cantidad||1,1)));
     let ini=null,k=0; for(const l of lotes){ const n=l.cantidad||0; if(ez.idx>=k&&ez.idx<k+n){ ini={l,kg:(l.animales&&l.animales[ez.idx-k]&&l.animales[ez.idx-k].kg)||promDe(l)}; break; } k+=n; }
     E.push({f:ini?ini.l.fecha:"",cat:"Lechón",det:"1 lechón"+(ini?" • "+peso(ini.kg)+" kg ("+peso(ini.kg*2)+" lb)":""),prov:ini?provCorto(ini.l.proveedor):"",monto:iv.lechon,n:1,kg:0});
-    insOrd.forEach(x=>{ const q=cuotaIns(x,ez,pl); if(q) E.push(entIns(detInsumoNeto(x,q))); });
-    ajusteSobrante(ez,pl).items.forEach(it=>E.push({f:it.fecha,cat:it.cat,det:it.tit+" • "+it.unit,prov:"",monto:it.monto,kg:it.kg,n:0}));   /* sobrante recibido: renglón positivo; el descuento ya va neto dentro de cada compra */
+    insOrd.forEach(x=>{ const q=cuotaIns(x,ez,pl); if(q) E.push(entIns(detInsumo(x,q.f,q.n))); });
+    ajusteSobrante(ez,pl).items.forEach(it=>E.push({f:it.fecha,cat:it.cat,det:(it.cat==="Bore"?"Bore restante descontado":"Concentrado sobrante descontado")+" • "+peso(it.kg)+" kg",prov:"",monto:it.monto,kg:it.kgNeto,n:0}));
     objIns=iv.alimento;
   } else {
     [...D.lotes].sort(ord).forEach(l=>{
@@ -5550,53 +5228,28 @@ const kgConcentrado = () => D.insumos.filter(x=>conceptoIns(x)==="Concentrado").
 const kgSobrante = () => D.cerdos.reduce((a,c)=>a+(c.sobranteKg||0),0);
 const kgBoreRest = () => D.cerdos.reduce((a,c)=>a+(c.boreRestanteKg||0),0);
 let _panelHTML="";
-/* ===== Vista de la tarjeta «Inversión y gastos»: 🌐👁️ lote completo · 🐷👁️ un cerdo ===== */
-let vistaInvKey="", _vistaInvProy=null;   /* "" = lote completo · si no, key del cerdo en plantelCerdos() */
-function setVistaInv(k){ vistaInvKey=k||""; _panelHTML=""; renderPanel(); }
-/* 🌐👁️: la tarjeta pasa a «Lote Completo» y se abre el Historial Global en modo SOLO LECTURA */
-function abrirHistorialLote(){ setVistaInv(""); hgAbrir("lote",""); }
-/* 🐷👁️ → elegir cerdo: la tarjeta pasa a «Viendo: Cerdo #X» y se abre su Historial Individual en SOLO LECTURA */
-function elegirCerdoInv(k){ setVistaInv(k); hgAbrir("cerdo",k); }
-function abrirVistaCerdo(){
-  try{
-    const pl=plantelCerdos(), el=$("vcLista"); if(!el) return;
-    if(!pl.length){ el.innerHTML='<div class="empty">Aún no hay cerdos en este lote.</div>'; }
-    else el.innerHTML=`<button class="rst${vistaInvKey?"":" on"}" onclick="cerrarForm('mVistaInv');abrirHistorialLote()"><div>🌐 Ver Lote Completo<small>Total global de la ceba</small></div><span class="vv">${money(totLech()+totIns())}</span></button>`
-      +pl.map(e=>{ const iv=inversionCerdo(e,pl), sac=e.c&&e.c.fecha;
-        return `<button class="${e.key===vistaInvKey?"on":""}" data-k="${esc(e.key)}" onclick="cerrarForm('mVistaInv');elegirCerdoInv(this.dataset.k)"><div>🐷 ${esc(e.nombre)}<small>${sac?"Sacrificado · "+fechaTxt(e.c.fecha):"En ceba"}</small></div><span class="vv">${money(Math.max(0,iv.total))}</span></button>`; }).join("");
-    $("mVistaInv").classList.add("open"); const sh=$("mVistaInv").querySelector(".sheet"); if(sh) sh.scrollTop=0;
-  }catch(e){ console.warn("Vista por cerdo:",e); }
-}
 function renderPanel(){
   try{
     const el=$("panel"); if(!el||vista!=="app") return;
     const p=proyActual();
     if(!p){ const h='<div class="card empty">Selecciona o crea un lote para ver el panel.</div>'; if(h!==_panelHTML){ _panelHTML=h; el.innerHTML=h; } return; }
-    let lech=totLech(), ins=totIns(), inv=lech+ins;
-    /* Vista de la tarjeta Inversión y gastos: lote completo o un cerdo (consumo neto real: nunca negativo) */
-    if(_vistaInvProy!==proyActivo){ vistaInvKey=""; _vistaInvProy=proyActivo; }
-    let vz=null, vIv=null;
-    if(vistaInvKey){ try{ const pl=plantelCerdos(); vz=pl.find(e=>e.key===vistaInvKey)||null; if(vz) vIv=inversionCerdo(vz,pl); }catch(e){ vz=null; vIv=null; } if(!vz) vistaInvKey=""; }
-    const invLote=inv;   /* el Balance sigue mostrando el lote completo */
-    if(vz&&vIv){ lech=Math.max(0,vIv.lechon); ins=Math.max(0,vIv.alimento); inv=lech+ins; }
-    const ven=D.ventas.reduce((a,v)=>a+(v.total||0),0), cob=D.ventas.reduce((a,v)=>a+saldo(v),0), u=ven-invLote;
+    const lech=totLech(), ins=totIns(), inv=lech+ins;
+    const ven=D.ventas.reduce((a,v)=>a+(v.total||0),0), cob=D.ventas.reduce((a,v)=>a+saldo(v),0), u=ven-inv;
     const tot=cerdosBase().length, sac=D.cerdos.length, vivos=tot?cerdosVivos().length:0;
     const apart=(D.preventas||[]).filter(x=>x.estado==="Apartado").length;
-    const dias=diasCeba(p), fin=p.estado==="Finalizado", pgN=carteraPorCobrar().length;
+    const dias=diasCeba(p), fin=p.estado==="Finalizado";
     const mini=(a,b)=>`<div><span>${a}</span><b>${b}</b></div>`;
     const h=`<div class="dhead"><h2>🐖 ${esc(p.nombre)}</h2><span class="tag ${fin?"fin":"enceba"}">${fin?"⚪ Finalizado":"🟢 En ceba"}</span></div>
 <div class="dtile d-inv"><button class="dcard" onclick="irA('inversion')" aria-label="Inversión y gastos">
   <div class="dtop"><span class="dico">🛒</span><span class="dtit">INVERSIÓN Y GASTOS</span><span class="dgo">›</span></div>
-  <div class="dview${vz?" ind":""}">${vz?"🐷 Viendo: "+esc(vz.nombre):"🌐 Viendo: Lote Completo"}</div>
-  <div class="dbig">${money(inv)}</div><div class="dlbl">${vz?"Inversión asignada: lechón + alimento e insumos":"Lechones, concentrado, fletes y medicinas"}</div>
-  <div class="dmini">${mini("Lechones",money(lech))}${mini("Insumos",money(ins))}${vz?mini("Compras",vIv.compras):mini("Registros",D.lotes.length+D.insumos.length)}</div></button>
-  <div class="dvbtns"><button class="deye${vz?"":" on"}" onclick="abrirHistorialLote()" aria-label="Ver historial global del lote (solo lectura)" title="Historial global del lote (solo lectura)" aria-pressed="${vz?"false":"true"}">🌐👁️</button><button class="deye${vz?" on":""}" onclick="abrirVistaCerdo()" aria-label="Ver inversión por cerdo" title="Inversión por cerdo" aria-pressed="${vz?"true":"false"}">🐷👁️</button></div>
+  <div class="dbig">${money(inv)}</div><div class="dlbl">Lechones, concentrado, fletes y medicinas</div>
+  <div class="dmini">${mini("Lechones",money(lech))}${mini("Insumos",money(ins))}${mini("Registros",D.lotes.length+D.insumos.length)}</div></button>
+  <button class="deye" onclick="abrirHistorialGastos()" aria-label="Ver historial de gastos" title="Ver historial de gastos">👁️</button>
   <div class="dchips"><button onclick="abrirForm('mInsumo')">＋ Concentrado / insumos</button><button onclick="abrirForm('mLote')">＋ Compra de lechones</button><button onclick="abrirHistorialGastos()">👁️ Historial</button></div></div>
 <div class="dtile d-ven"><button class="dcard" onclick="irA('sacrificio')" aria-label="Ventas y sacrificios">
   <div class="dtop"><span class="dico">🥩</span><span class="dtit">VENTAS Y SACRIFICIOS</span><span class="dgo">›</span></div>
   <div class="dbig">${sac}${tot?" de "+tot:""}</div><div class="dlbl">cerdos sacrificados · canal y despiece</div>
   <div class="dmini">${mini("Ventas",money(ven))}${mini("Por cobrar",money(cob))}${mini("Preventas",apart)}</div></button>
-  <button class="deye dpagb${pgN?"":" ok"}" onclick="abrirPagos()" aria-label="Pagos pendientes" title="Pagos pendientes">💵${pgN?`<i class="dbdg">${pgN}</i>`:""}</button>
   <div class="dchips"><button onclick="abrirNuevo('mSacrificio')">＋ Sacrificio</button><button onclick="abrirNuevo('mVenta')">＋ Venta</button><button onclick="irA('ventas')">Ventas</button><button onclick="irA('preventa')">Preventa</button><button onclick="irA('deudores')">Clientes</button><button onclick="irRendimiento()">Ganancia por cerdo</button></div></div>
 <div class="dtile d-ceb"><button class="dcard" onclick="irA('ceba')" aria-label="Estado del lote y ceba">
   <div class="dtop"><span class="dico">🐖</span><span class="dtit">ESTADO DEL LOTE / CEBA</span><span class="dgo">›</span></div>
@@ -5605,7 +5258,7 @@ function renderPanel(){
 <div class="dtile d-bal"><button class="dcard" onclick="irA('resumen')" aria-label="Balance y rentabilidad">
   <div class="dtop"><span class="dico">📊</span><span class="dtit">BALANCE Y RENTABILIDAD</span><span class="dgo">›</span></div>
   <div class="dbig ${u>=0?"pos":"neg"}">${money(u)}</div><div class="dlbl">Utilidad proyectada (ventas − inversión)</div>
-  <div class="dmini">${mini("Invertido",money(invLote))}${mini("Ventas",money(ven))}${mini("Por cobrar",money(cob))}</div></button></div>`;
+  <div class="dmini">${mini("Invertido",money(inv))}${mini("Ventas",money(ven))}${mini("Por cobrar",money(cob))}</div></button></div>`;
     if(h!==_panelHTML){ _panelHTML=h; el.innerHTML=h; }   /* solo se repinta si cambió algo: no se pierde un toque */
   }catch(e){}
 }
@@ -5630,7 +5283,7 @@ function irRendimiento(){
   irA("resumen");
   setTimeout(()=>{ const e=$("rendimiento"); if(e) window.scrollTo({top:Math.max(0,e.getBoundingClientRect().top+window.scrollY-140),behavior:"smooth"}); },80);
 }
-function renderAll(){filtrarProyecto();registrarCortesExtra();renderInversion();renderInventario();refrescarItems();renderVentas();renderDeudores();renderResumen();renderPreventas();llenarCNombre();infoFechaSac();panelPVSac();try{xcSyncPreventa();}catch(e){}estadoBtnSacrificio();renderHistorico();renderPanel();renderHistorialGastos();renderPagos();renderCeba();renderInicio();asegurarInicial();sanearDespiece();try{ccSync();}catch(e){}}
+function renderAll(){filtrarProyecto();registrarCortesExtra();renderInversion();renderInventario();refrescarItems();renderVentas();renderDeudores();renderResumen();renderPreventas();llenarCNombre();infoFechaSac();panelPVSac();try{xcSyncPreventa();}catch(e){}estadoBtnSacrificio();renderHistorico();renderPanel();renderHistorialGastos();renderCeba();renderInicio();asegurarInicial();sanearDespiece();try{ccSync();}catch(e){}}
 
 /* ===== Arranque ===== */
 function net(){const on=navigator.onLine,l=$("ledNet");l.className="led "+(on?"on":"");l.querySelector("span").textContent=on?"En línea":"Sin red";}
@@ -5642,8 +5295,8 @@ seguro(renderPItems,"items");
 seguro(function(){ irA(location.hash.slice(1)||"panel"); },"navegación");
 seguro(renderAll,"render");
 seguro(function(){ cargarFirebase().then(initFB,initFB); },"firebase");
-/* Service Worker: la versión (SW_VERSION) fuerza al navegador a bajar el sw.js nuevo, que descarta las cachés viejas (hoy: ceba-cerdos-v9). Súbela junto con CACHE en sw.js */
-const SW_VERSION="9";
+/* Service Worker: la versión (SW_VERSION) fuerza al navegador a bajar el sw.js nuevo, que descarta las cachés viejas (hoy: ceba-cerdos-v8). Súbela junto con CACHE en sw.js */
+const SW_VERSION="8";
 /* Registro del Service Worker en su propio try/catch: si Safari lo bloquea (modo restringido / privado) la app sigue normal */
 try{
   if("serviceWorker" in navigator && location.protocol.indexOf("http")===0) {
