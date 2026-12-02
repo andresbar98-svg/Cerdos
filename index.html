@@ -505,6 +505,11 @@ nav button,.navback,#btnProy,header button{position:relative;z-index:1000;pointe
 .d-bal{border-top:5px solid #7fd1a0}.d-inv{border-top:5px solid #e8a07a}.d-ven{border-top:5px solid #f0c36a}.d-ceb{border-top:5px solid #8fb7ff}
 /* ===== Historial de gastos (👁️) ===== */
 .d-inv{position:relative}.d-inv .dtop{padding-right:46px}
+/* ===== Botón 💵 cobrar (Ventas y sacrificios) ===== */
+.d-ven{position:relative}.d-ven .dtop{padding-right:46px}
+.dcash{position:absolute;top:10px;right:38px;width:42px;height:42px;display:flex;align-items:center;justify-content:center;font-size:20px;line-height:1;background:rgba(224,112,112,.14);border:1px solid rgba(224,112,112,.55);border-radius:12px;color:var(--tx);cursor:pointer;z-index:2;padding:0}.dcash:active{background:rgba(224,112,112,.28)}
+.dcash.ok{background:rgba(255,255,255,.08);border-color:var(--line)}
+.dcash .nb{position:absolute;top:-8px;right:-8px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:#e07070;color:#fff;font-size:11px;font-weight:800;line-height:20px;text-align:center;box-sizing:border-box}
 .deye{position:absolute;top:10px;right:38px;width:42px;height:42px;display:flex;align-items:center;justify-content:center;font-size:20px;line-height:1;background:rgba(255,255,255,.08);border:1px solid var(--line);border-radius:12px;color:var(--tx);cursor:pointer;z-index:2;padding:0}.deye:active{background:rgba(255,255,255,.16)}
 .hg-sum{display:grid;grid-template-columns:1fr 1.4fr;gap:8px;margin:8px 0}
 .hg-sum div{background:var(--s1);border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center;min-width:0}
@@ -1032,6 +1037,8 @@ const firebaseConfig = {
 
 /* ===== Utilidades ===== */
 const $ = id => document.getElementById(id);
+/* Casillas fijas extra del despiece (junto a Orejas): ver «Casillas FIJAS extra» más abajo */
+var FZ_NOMS=["Cuero","Cabeza","Cogote","Nuca","Mico"];
 const CORTES = [["carne","Carne"],["costilla","Costilla"],["lomo","Lomo"],["pesuna","Pesuña"],["orejas","Orejas"],["otros","Otros"]];
 /* Claves antiguas (pierna, brazo, tocino, cabeza) se agrupan para que los registros viejos sigan funcionando */
 const LEG = {pierna:"Pierna",brazo:"Brazo",tocino:"Tocino / Papada",cabeza:"Cabeza / Vísceras"};
@@ -1792,7 +1799,7 @@ function buildCortesForm(){
     '<h3 style="margin-top:16px">Costilla</h3><div class="g2">'+inp("c_k1","Costilla 1 (lb) · opcional","sumarCostillas()")+inp("c_k2","Costilla 2 (lb) · opcional","sumarCostillas()")+'</div>'+
     '<label>Total Costilla (lb)</label><input type="number" inputmode="decimal" step="0.01" id="cCostilla" oninput="dbn.costillaDirecta()" placeholder="Suma de las 2 piezas">'+
     '<div class="sub" style="margin:6px 0 0">Se suma con las 2 piezas, o escribe el total si las pesaste juntas.</div>'+
-    '<h3 style="margin-top:16px">Demás cortes</h3><div class="g2">'+inp("c_lomo","Lomo (lb)","sumarCortes()")+fxHTML("c","pesuna")+fxHTML("c","orejas")+fxHTML("c","asadura")+'</div>'+xcHTML("c");
+    '<h3 style="margin-top:16px">Demás cortes</h3><div class="g2">'+inp("c_lomo","Lomo (lb)","sumarCortes()")+fxHTML("c","pesuna")+fxHTML("c","orejas")+fxHTML("c","asadura")+fzTodosHTML("c")+'</div>'+xcHTML("c");
 }
 function sumarPiezas(){ const t=PZ.reduce((a,i)=>a+val(i),0); $("cCarne").value=t>0?Math.round(t*100)/100:""; sumarCortes(); }
 function carneDirecta(){ PZ.forEach(i=>$(i).value=""); sumarCortes(); }
@@ -1905,7 +1912,7 @@ function ecBuild(){
     '<label>Total Carne (lb)</label><input type="number" inputmode="decimal" step="0.01" id="ecCarne" oninput="dbn.ecCarneDir()" placeholder="Suma de las 4 piezas">'+
     '<h3 style="margin-top:16px">Costilla</h3><div class="g2">'+inp("ec_k1","Costilla 1 (lb)","ecCostillas()")+inp("ec_k2","Costilla 2 (lb)","ecCostillas()")+'</div>'+
     '<label>Total Costilla (lb)</label><input type="number" inputmode="decimal" step="0.01" id="ecCostilla" oninput="dbn.ecCostillaDir()" placeholder="Suma de las 2 piezas">'+
-    '<h3 style="margin-top:16px">Demás cortes</h3><div class="g2">'+inp("ec_lomo","Lomo (lb)","ecCalc()")+fxHTML("ec","pesuna")+fxHTML("ec","orejas")+fxHTML("ec","asadura")+'</div>'+xcHTML("ec");
+    '<h3 style="margin-top:16px">Demás cortes</h3><div class="g2">'+inp("ec_lomo","Lomo (lb)","ecCalc()")+fxHTML("ec","pesuna")+fxHTML("ec","orejas")+fxHTML("ec","asadura")+fzTodosHTML("ec")+'</div>'+xcHTML("ec");
 }
 function ecPiezas(){ $("ecCarne").value=ecR(ECP.reduce((a,i)=>a+ecVal(i),0)); ecCalc(); }
 function ecCarneDir(){ ECP.forEach(i=>$(i).value=""); ecCalc(); }
@@ -1929,6 +1936,7 @@ function stockFilas(c,live){
       const n=r.querySelector(".xc-n").value.trim().replace(/\s+/g," "); if(!n||XC_BASE.includes(xcNorm(n))) return null;
       const k=r.dataset.k||xcClave(n); return k==="x_"?null:{k,n,u:!!r.dataset.u};
     }).filter(Boolean);
+    fzFilas("ec").forEach(r=>filasXc.push({k:r.k,n:r.n,u:r.u}));
     filasXc.forEach(r=>nom[r.k]=r.n);
     if(asValor("ec")>0) nom[AS_KEY]=AS_NOM;
   } else {
@@ -1996,13 +2004,15 @@ function editarCerdo(id){
   $("ec_lomo").value=ecR(initCorte(c,"lomo"));
   /* filas dinámicas: personalizados guardados + el «Otros» antiguo (conserva su clave para no descuadrar ventas ya hechas) */
   xcLimpiar("ec");
-  Object.keys(c.cortesNom||{}).filter(k=>esExtra(k)&&k!==AS_KEY&&k!=="x_visceras"&&(+(c.cortes||{})[k]||0)>0).forEach(k=>xcAgregar("ec",c.cortesNom[k],c.cortes[k],k,!!(c.cortesUnd&&c.cortesUnd[k])));
+  Object.keys(c.cortesNom||{}).filter(k=>esExtra(k)&&k!==AS_KEY&&k!=="x_visceras"&&!fzEs(k)&&(+(c.cortes||{})[k]||0)>0).forEach(k=>xcAgregar("ec",c.cortesNom[k],c.cortes[k],k,!!(c.cortesUnd&&c.cortesUnd[k])));
+  FZ_NOMS.forEach(n=>{ const k=fzKey(n), v=+(c.cortes||{})[k]||0; if(v>0) fzModo("ec",k,!!(c.cortesUnd&&c.cortesUnd[k]),String(Math.round(v*100)/100),false); });   /* casillas fijas: lo guardado */
+  fzDesdePreventa("ec",c);
   { const lo=initCorte(c,"otros"); if(lo>0) xcAgregar("ec",c.otrosDesc||"Otros",lo,"otros"); }
   ["asadura","pesuna","orejas"].forEach(f=>{   /* casillas fijas: lo guardado (con su medida) o, si no hay nada, lo pedido en preventa */
     const ak=f==="asadura"?((+(c.cortes||{})[AS_KEY]||0)>0?AS_KEY:(+(c.cortes||{}).x_visceras||0)>0?"x_visceras":AS_KEY):f,
           v=f==="asadura"?(+(c.cortes||{})[ak]||0):initCorte(c,f);
     if(v>0) fxModo("ec",f,!!(c.cortesUnd&&c.cortesUnd[ak]),String(Math.round(v*100)/100),false);
-    else { fxModo("ec",f,false,"",false); const a=fxDesdePreventa(c,f); if(a) fxModo("ec",f,a.u,a.u?String(a.q):"",false); }
+    else { fxModo("ec",f,f==="asadura","",false); const a=fxDesdePreventa(c,f); if(a) fxModo("ec",f,a.u,a.u?String(a.q):"",false); }
   });
   xcSyncPreventa("ec",c);   /* cortes especiales pedidos en preventa */
   ecCalc(); ecAnularEstado(c); $("mEditCerdo").classList.add("open"); $("mEditCerdo").querySelector(".sheet").scrollTop=0;
@@ -2078,7 +2088,8 @@ function renderVivos(){
 }
 function renderInventario(){
   renderVivos();
-  const cs=[...D.cerdos].sort((a,b)=>(a.creado||0)-(b.creado||0));
+  /* más reciente primero: por fecha de sacrificio y, si empatan, por orden de registro */
+  const cs=[...D.cerdos].sort((a,b)=>String(b.fecha||"").localeCompare(String(a.fecha||""))||(b.creado||0)-(a.creado||0));
   $("inventario").innerHTML=cs.length?cs.map(c=>{
     const mine=pvDe(c.nombre,c.arete),fal=faltantes(c),bk=BUCKETS.filter(b=>pvLb(mine,b.k)>0);
     const mat=respMat(c)||respMat(gastoDeCerdo(c)||{});   /* encargado del sacrificio: el del cerdo o, si falta, el de su gasto */
@@ -2124,6 +2135,8 @@ const tipoSacrificio = c => (c.tipoSalida==="canal"||c.tipoSalida==="despiece") 
 const modoDeTipo = c => tipoSacrificio(c)==="canal" ? "caliente" : "despiece";
 /* Un cerdo solo se puede vender en la modalidad de su tipo de sacrificio */
 const aptoVenta = c => modoDeTipo(c)===(vModo==="caliente"?"caliente":"despiece") && (vModo==="caliente" ? canalDisp(c)>1e-9 : cerdoConStock(c));
+/* Cortes que se venden por unidad: los que el cerdo guarda por unidad (la Asadura por defecto); sin cerdo elegido, solo la Asadura */
+const itemUnd = (c,it) => !esCaliente(it) && (c ? undCorte(c,it.corte) : (it.corte==="x_asadura"||it.corte==="x_visceras"));
 const uItem = i => i.unidad==="und" ? "und" : (i.unidad==="kg"||esCaliente(i) ? "kg" : "lb");
 const MSG_SIN_STOCK="No hay cerdos con inventario disponible para venta";
 /* Texto del cerdo en el selector de Ventas: «Cerdo #1 (Arete: 125)»; si no se puede vender, la razón */
@@ -2146,13 +2159,14 @@ function renderItems(){
   $("vAddItem").style.display=vModo==="caliente"?"none":"";
   if(vModo==="caliente"){ renderItemCaliente(cs); return; }
   $("vItems").innerHTML=carrito.map((it,i)=>{
-    const c=cs.find(x=>x.id===it.cerdoId);
+    const c=cs.find(x=>x.id===it.cerdoId), un=itemUnd(c,it);
+    if(un) it.unidad="und"; else delete it.unidad;
     return `<div class="item"><div class="ih"><b>Corte ${i+1}</b>${carrito.length>1?`<button class="sm del" onclick="quitarItem(${i})">Quitar</button>`:""}</div>
     <div class="ig">
     <div class="full"><label>Corte</label><select onchange="setCorteSel(${i},this.value)">${opcionesCorteHTML(c,it,[])}</select></div>
     ${(it.corte==="otros"||it.desc)?`<div class="full"><label>Descripción en el comprobante (opcional)</label><input value="${esc(it.desc||"")}" placeholder="${esc((c&&c.otrosDesc)||"Ej: Cabeza, Papada, Asadura")}" oninput="carrito[${i}].desc=this.value"></div>`:""}
-    <div><label>Cantidad (lb)</label><input type="number" inputmode="decimal" step="0.01" value="${it.cant||""}" oninput="setItem(${i},'cant',this.value)"></div>
-    <div><label>Precio por lb ($)</label><input class="money" inputmode="numeric" value="${it.precio?miles(it.precio):""}" oninput="setItem(${i},'precio',this.value)" placeholder="0"></div>
+    <div><label>${un?"Cantidad (und)":"Cantidad (lb)"}</label><input type="number" inputmode="${un?"numeric":"decimal"}" step="${un?"1":"0.01"}" value="${it.cant||""}" oninput="setItem(${i},'cant',this.value)"></div>
+    <div><label>${un?"Precio por unidad ($)":"Precio por lb ($)"}</label><input class="money" inputmode="numeric" value="${it.precio?miles(it.precio):""}" oninput="setItem(${i},'precio',this.value)" placeholder="0"></div>
     <div class="full sub">Subtotal: <b id="sub${i}">$0</b></div>
     </div></div>`;
   }).join("");
@@ -2190,7 +2204,7 @@ function guardarVenta(){
   if(exceso.length){ const x=exceso[0]; return toast("Stock insuficiente de "+nomCorte(x.k)+" en "+x.c.nombre+": pides "+peso(x.cant)+" lb y solo hay "+peso(x.disp)+" lb"+(exceso.length>1?" (y "+(exceso.length-1)+" corte(s) más)":"")); }
   { const m=excesoPresa(carrito,[]); if(m) return toast(m); }   /* stock por pieza: Pierna 1, Brazo 2… */
   const aviso="";
-  const items=carrito.map(it=>{const c=D.cerdos.find(x=>x.id===it.cerdoId);return{cerdoId:c.id,cerdoNombre:c.nombre,arete:c.arete||"",corte:it.corte,desc:(it.desc||"").trim(),cantidad:it.cant,precio:it.precio,subtotal:Math.round(it.cant*it.precio),...(vModo!=="caliente"&&it.corte==="carne"&&esSubcarne(it.presa)?{presa:it.presa}:{}),...(vModo==="caliente"?{modo:"caliente",unidad:"kg"}:{modo:"despiece"})};});
+  const items=carrito.map(it=>{const c=D.cerdos.find(x=>x.id===it.cerdoId);return{cerdoId:c.id,cerdoNombre:c.nombre,arete:c.arete||"",corte:it.corte,desc:(it.desc||"").trim(),cantidad:it.cant,precio:it.precio,subtotal:Math.round(it.cant*it.precio),...(vModo!=="caliente"&&it.corte==="carne"&&esSubcarne(it.presa)?{presa:it.presa}:{}),...(vModo==="caliente"?{modo:"caliente",unidad:"kg"}:{modo:"despiece",...(it.unidad==="und"?{unidad:"und"}:{})})};});
   const flete=fleteVenta();
   if(vFlOn&&flete<=0) return toast("Ingresa el valor del flete o elige «Sin flete»");
   const total=items.reduce((a,i)=>a+i.subtotal,0)+flete,e=$("vEstado").value;
@@ -2774,7 +2788,7 @@ function registrarCortesExtra(){
 }
 
 /* ===== Filas dinámicas «+ Agregar otro corte» (pref «c» = registrar sacrificio, «ec» = editar pesaje) ===== */
-const XC_BASE=["carne","costilla","lomo","pesuna","pesuña","orejas","asadura","visceras","vísceras"];   /* nombres con casilla propia fija */
+const XC_BASE=["carne","costilla","lomo","pesuna","pesuña","orejas","asadura","visceras","vísceras","cuero","cabeza","cogote","nuca","mico"];   /* nombres con casilla propia fija */
 const XC_SUG=["Menudo","Chunchullo","Papada","Cabeza","Tocino","Chicharrón","Manteca","Hígado","Patas","Rabo","Huesos"];
 const xcNorm = t => String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
 const xcClave = n => "x_"+xcNorm(n).replace(/[^a-z0-9]+/g,"_").replace(/^_+|_+$/g,"");
@@ -2825,9 +2839,11 @@ const AS_KEY="x_asadura", AS_NOM="Asadura";
 function fxEtq(f,u){ const n={asadura:"Asadura",pesuna:"Pesuña",orejas:"Orejas"}[f]; return f==="asadura"?n:(u?n:n+" (lb)"); }
 function fxHTML(pref,f){
   const n={asadura:"Asadura",pesuna:"Pesuña",orejas:"Orejas"}[f], h=pref==="c"?"sumarCortes()":"ecCalc()", a="'"+pref+"','"+f+"'";
-  return '<div id="'+pref+'Fx_'+f+'"><div class="as-h"><label id="'+pref+'FxL_'+f+'" for="'+pref+'_'+f+'">'+fxEtq(f,false)+'</label>'+
-    '<div class="xm-sw" role="group" aria-label="Medida de '+n+'"><button type="button" class="as-l act" onclick="fxModo('+a+',false)">lb</button><button type="button" class="as-u" onclick="fxModo('+a+',true)">Unidad</button></div></div>'+
-    '<input id="'+pref+'_'+f+'" type="number" inputmode="decimal" step="0.01" min="0" placeholder="Peso (lb)" aria-label="'+n+': peso en libras" oninput="'+h+'"></div>';
+  const u0=f==="asadura";   /* la Asadura se maneja por unidad: arranca en «Unidad» */
+  return '<div id="'+pref+'Fx_'+f+'"'+(u0?' data-u="1"':'')+'><div class="as-h"><label id="'+pref+'FxL_'+f+'" for="'+pref+'_'+f+'">'+fxEtq(f,u0)+'</label>'+
+    '<div class="xm-sw" role="group" aria-label="Medida de '+n+'"><button type="button" class="as-l'+(u0?'':' act')+'" onclick="fxModo('+a+',false)">lb</button><button type="button" class="as-u'+(u0?' act':'')+'" onclick="fxModo('+a+',true)">Unidad</button></div></div>'+
+    (u0?'<input id="'+pref+'_'+f+'" type="number" inputmode="numeric" step="1" min="1" placeholder="Cantidad (unid)" aria-label="'+n+': cantidad de unidades" oninput="'+h+'">'
+       :'<input id="'+pref+'_'+f+'" type="number" inputmode="decimal" step="0.01" min="0" placeholder="Peso (lb)" aria-label="'+n+': peso en libras" oninput="'+h+'">')+'</div>';
 }
 function fxEsUnd(pref,f){ const w=$(pref+"Fx_"+f); return !!w&&w.dataset.u==="1"; }
 function fxValor(pref,f){ const i=$(pref+"_"+f); if(!i) return 0; const v=parseFloat(i.value)||0; return fxEsUnd(pref,f)?Math.round(v):v; }
@@ -2844,7 +2860,7 @@ function fxModo(pref,f,u,v,rec){
   i.value=(v!==undefined)?v:(u?"1":"");
   if(rec!==false){ if(pref==="c") sumarCortes(); else ecCalc(); }
 }
-function fxResetTodo(pref){ ["asadura","pesuna","orejas"].forEach(f=>fxModo(pref,f,false,"",false)); }
+function fxResetTodo(pref){ ["asadura","pesuna","orejas"].forEach(f=>fxModo(pref,f,f==="asadura","",false)); }   /* Asadura vuelve a «Unidad» */
 /* Alias de la Asadura */
 function asHTML(pref){ return fxHTML(pref,"asadura"); }
 function asEsUnd(pref){ return fxEsUnd(pref,"asadura"); }
@@ -2882,7 +2898,7 @@ function pvCorteInv(i,c){
 }
 
 const xcOcultos=new Set(); let xcCerdoAct="";
-function pvCortesEspeciales(nombre,arete){
+function pvCortesEspeciales(nombre,arete,incFz){
   const m=new Map(), ESP=new Set(["cabeza","visceras","chunchullo",PRESA_OTRO]);
   [...pvDe(nombre,arete),...pvSin()].forEach(p=>(p.items||[]).forEach(i=>{   /* encargos de este cerdo + los «sin asignar» */
     let n="", k="";
@@ -2891,7 +2907,7 @@ function pvCortesEspeciales(nombre,arete){
     else if(!i.presa&&i.corte==="otros"){ n=(i.desc||"").trim(); }
     else if(!i.presa&&(i.corte==="cabeza"||i.corte==="tocino")){ n=(i.desc||"").trim()||(i.corte==="cabeza"?"Cabeza":"Tocino"); }   /* claves antiguas de preventa */                       /* «Otros» con descripción: Asadura, Papada, Tocino… */
     n=n.replace(/\s+/g," ").trim(); if(!n) return;
-    if(!k) k=xcClave(n); if(k==="x_"||XC_BASE.includes(xcNorm(n))) return;              /* nombre inválido o ya tiene su campo propio */
+    if(!k) k=xcClave(n); if(k==="x_"||(XC_BASE.includes(xcNorm(n))&&!(incFz&&fzEs(k)))) return;   /* nombre inválido o ya tiene su campo propio */
     const u=esUnid(i), q=u?Math.max(1,Math.round(+i.unidades||1)):0, o=m.get(k);
     if(!o) m.set(k,{k,n,u,q});
     else if(o.u===u&&u) o.q+=q;                                                         /* dos encargos del mismo corte por unidad se suman */
@@ -2910,9 +2926,10 @@ function xcSyncPreventa(pref,cerdo){
     const md=$("mSacrificio"); if(!md||!md.classList.contains("open")) return;
     sel=cerdoDespiece();
     const id=sel?norm(sel.nombre)+"|"+norm(sel.arete||""):"";
-    if(id!==xcCerdoAct){ xcCerdoAct=id; box.querySelectorAll(".xc-row[data-a]").forEach(r=>r.remove()); xcOcultos.clear(); xcRecalc("c"); if(sel) ["asadura","pesuna","orejas"].forEach(f=>{ const a=fxDesdePreventa(sel,f); if(a) fxModo("c",f,a.u,a.u?String(a.q):"",false); else if(fxEsUnd("c",f)) fxModo("c",f,false,"",false); }); sumarCortes(); }   /* otro cerdo: se descartan las filas del anterior y la Asadura toma la medida pedida */
+    if(id!==xcCerdoAct){ xcCerdoAct=id; box.querySelectorAll(".xc-row[data-a]").forEach(r=>r.remove()); xcOcultos.clear(); xcRecalc("c"); if(sel) ["asadura","pesuna","orejas"].forEach(f=>{ const a=fxDesdePreventa(sel,f); if(a) fxModo("c",f,a.u,a.u?String(a.q):"",false); else if(fxEsUnd("c",f)!==(f==="asadura")) fxModo("c",f,f==="asadura","",false); }); fzLimpiar("c"); fzDesdePreventa("c",sel); sumarCortes(); }   /* otro cerdo: se descartan las filas del anterior y la Asadura toma la medida pedida */
   }
   if(!sel) return;
+  if(pref==="ec") fzDesdePreventa("ec",sel);
   const hay=new Set(); box.querySelectorAll(".xc-row").forEach(r=>{ hay.add(xcAlias(r.dataset.a||"")); hay.add(xcAlias(r.dataset.k||"")); hay.add(xcAlias(xcClave(r.querySelector(".xc-n").value))); });
   const nuevos=pvCortesEspeciales(sel.nombre,sel.arete||"").filter(c=>!hay.has(xcAlias(c.k))&&!xcOcultos.has(c.k));
   nuevos.forEach(c=>xcAgregar(pref,c.n,c.u?c.q:0,null,c.u,c.k));
@@ -2946,7 +2963,7 @@ function xcModalGuardar(){
   xcAgregar(xmPref,n,v,null,u); xcCerrar();            /* suma al desglose «Otros cortes»; al guardar el cerdo entra al catálogo de Preventas y Ventas */
   toast("Corte agregado: "+n+" · "+peso(v)+(u?" und":" lb"));
 }
-function xcLimpiar(pref){ const b=$(pref+"XcList"); if(b) b.innerHTML=""; xcOcultos.clear(); if(pref==="c") xcCerdoAct=""; }
+function xcLimpiar(pref){ const b=$(pref+"XcList"); if(b) b.innerHTML=""; fzLimpiar(pref); xcOcultos.clear(); if(pref==="c") xcCerdoAct=""; }
 /* Filas con nombre y peso > 0, agrupadas por clave (dos filas con el mismo nombre se suman) */
 function xcFilas(pref){
   const b=$(pref+"XcList"), m=new Map(); if(!b) return [];
@@ -2956,7 +2973,46 @@ function xcFilas(pref){
     const k=r.dataset.k||xcClave(n), o=m.get(k);
     if(o) o.lb+=v; else m.set(k,{k,n,lb:v,u});          /* lb guarda libras o, si u=true, unidades */
   });
+  fzFilas(pref).forEach(o=>{ const e=m.get(o.k); if(e) e.lb+=o.lb; else m.set(o.k,{...o}); });   /* casillas fijas (Cuero, Cabeza…) */
   return [...m.values()].map(o=>({...o,lb:Math.round(o.lb*100)/100}));
+}
+/* ===== Casillas FIJAS extra (Cuero, Cabeza, Cogote, Nuca, Mico): igual que Orejas, con selector [ lb | Unidad ].
+   Se guardan EXACTAMENTE como un corte personalizado (x_cuero…, cortesNom, cortesUnd): xcFilas() las incluye,
+   así que merma, guardado, inventario, preventas y ventas funcionan sin cambios. Para agregar otra, basta sumarla a FZ_NOMS y a XC_BASE. ===== */
+function fzKey(n){ return "x_"+String(n).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"_").replace(/^_+|_+$/g,""); }
+function fzEs(k){ return FZ_NOMS.some(n=>fzKey(n)===k); }
+function fzHTML(pref,n){
+  const k=fzKey(n), a="'"+pref+"','"+k+"'";
+  return `<div class="fz" id="${pref}Fz_${k}" data-k="${k}" data-n="${n}"><div class="as-h"><label id="${pref}FzL_${k}" for="${pref}FzI_${k}">${n} (lb)</label>`+
+    `<div class="xm-sw" role="group" aria-label="Medida de ${n}"><button type="button" class="as-l act" onclick="fzModo(${a},false)">lb</button><button type="button" class="as-u" onclick="fzModo(${a},true)">Unidad</button></div></div>`+
+    `<input id="${pref}FzI_${k}" type="number" inputmode="decimal" step="0.01" min="0" placeholder="Peso (lb)" aria-label="${n}: peso en libras" oninput="xcRecalc('${pref}')"></div>`;
+}
+function fzTodosHTML(pref){ return FZ_NOMS.map(n=>fzHTML(pref,n)).join(""); }
+function fzModo(pref,k,u,v,rec){
+  const w=$(pref+"Fz_"+k), i=$(pref+"FzI_"+k); if(!w||!i) return;
+  const n=w.dataset.n;
+  if(u) w.dataset.u="1"; else delete w.dataset.u;
+  w.querySelector(".as-l").classList.toggle("act",!u); w.querySelector(".as-u").classList.toggle("act",u);
+  $(pref+"FzL_"+k).textContent=u?n:n+" (lb)";
+  i.step=u?"1":"0.01"; i.min=u?"1":"0"; i.setAttribute("inputmode",u?"numeric":"decimal");
+  i.placeholder=u?"Cantidad (unid)":"Peso (lb)"; i.setAttribute("aria-label",n+(u?": cantidad de unidades":": peso en libras"));
+  i.value=(v!==undefined)?v:(u?"1":"");
+  if(rec!==false) xcRecalc(pref);
+}
+function fzFilas(pref){
+  return [...document.querySelectorAll('.fz[id^="'+pref+'Fz_"]')].map(w=>{
+    const i=w.querySelector("input"), u=w.dataset.u==="1", raw=parseFloat(i.value)||0, v=u?Math.round(raw):raw;
+    return v>0?{k:w.dataset.k,n:w.dataset.n,lb:v,u}:null;
+  }).filter(Boolean);
+}
+function fzLimpiar(pref){ document.querySelectorAll('.fz[id^="'+pref+'Fz_"]').forEach(w=>fzModo(pref,w.dataset.k,false,"",false)); }
+/* Medida pedida en preventa para un corte fijo → solo si la casilla está vacía */
+function fzDesdePreventa(pref,sel){
+  if(!sel) return;
+  pvCortesEspeciales(sel.nombre,sel.arete||"",true).filter(c=>fzEs(c.k)).forEach(c=>{
+    const w=$(pref+"Fz_"+c.k), i=$(pref+"FzI_"+c.k); if(!w||!i||(parseFloat(i.value)||0)>0) return;
+    fzModo(pref,c.k,!!c.u,c.u?String(c.q):"",false);
+  });
 }
 const xcSumaKey = (pref,k) => xcFilas(pref).filter(r=>r.k===k).reduce((a,r)=>a+r.lb,0);
 const xcTotal = (pref,soloExtras) => xcFilas(pref).filter(r=>!r.u&&(!soloExtras||esExtra(r.k))).reduce((a,r)=>a+r.lb,0);   /* solo libras: las unidades no entran a la merma */
@@ -5228,6 +5284,12 @@ const kgConcentrado = () => D.insumos.filter(x=>conceptoIns(x)==="Concentrado").
 const kgSobrante = () => D.cerdos.reduce((a,c)=>a+(c.sobranteKg||0),0);
 const kgBoreRest = () => D.cerdos.reduce((a,c)=>a+(c.boreRestanteKg||0),0);
 let _panelHTML="";
+/* 💵 Ir directo a los clientes con saldo pendiente, donde cada tarjeta tiene el botón «💵 Abonar» */
+function irCobrar(){
+  filtro="deudores"; try{ cFiltroCerdo=""; }catch(e){}
+  document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("act",x.dataset.f==="deudores"));
+  renderDeudores(); irA("deudores");
+}
 function renderPanel(){
   try{
     const el=$("panel"); if(!el||vista!=="app") return;
@@ -5237,6 +5299,7 @@ function renderPanel(){
     const ven=D.ventas.reduce((a,v)=>a+(v.total||0),0), cob=D.ventas.reduce((a,v)=>a+saldo(v),0), u=ven-inv;
     const tot=cerdosBase().length, sac=D.cerdos.length, vivos=tot?cerdosVivos().length:0;
     const apart=(D.preventas||[]).filter(x=>x.estado==="Apartado").length;
+    const nDeb=D.ventas.filter(v=>saldo(v)>0).length;
     const dias=diasCeba(p), fin=p.estado==="Finalizado";
     const mini=(a,b)=>`<div><span>${a}</span><b>${b}</b></div>`;
     const h=`<div class="dhead"><h2>🐖 ${esc(p.nombre)}</h2><span class="tag ${fin?"fin":"enceba"}">${fin?"⚪ Finalizado":"🟢 En ceba"}</span></div>
@@ -5250,6 +5313,7 @@ function renderPanel(){
   <div class="dtop"><span class="dico">🥩</span><span class="dtit">VENTAS Y SACRIFICIOS</span><span class="dgo">›</span></div>
   <div class="dbig">${sac}${tot?" de "+tot:""}</div><div class="dlbl">cerdos sacrificados · canal y despiece</div>
   <div class="dmini">${mini("Ventas",money(ven))}${mini("Por cobrar",money(cob))}${mini("Preventas",apart)}</div></button>
+  <button class="dcash${nDeb>0?"":" ok"}" onclick="irCobrar()" aria-label="Registrar pagos de clientes con saldo pendiente" title="Registrar pagos">💵${nDeb>0?`<span class="nb">${nDeb}</span>`:""}</button>
   <div class="dchips"><button onclick="abrirNuevo('mSacrificio')">＋ Sacrificio</button><button onclick="abrirNuevo('mVenta')">＋ Venta</button><button onclick="irA('ventas')">Ventas</button><button onclick="irA('preventa')">Preventa</button><button onclick="irA('deudores')">Clientes</button><button onclick="irRendimiento()">Ganancia por cerdo</button></div></div>
 <div class="dtile d-ceb"><button class="dcard" onclick="irA('ceba')" aria-label="Estado del lote y ceba">
   <div class="dtop"><span class="dico">🐖</span><span class="dtit">ESTADO DEL LOTE / CEBA</span><span class="dgo">›</span></div>
