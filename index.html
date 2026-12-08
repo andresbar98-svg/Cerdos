@@ -230,13 +230,6 @@ body.lectura .tkb,body.lectura .vrec{display:none}   /* modo lectura: recibo lim
 /* Comprobante con fondo de granja (3 franjas: título · medio elástico · cerdito) */
 .rc{position:relative;width:360px;margin:12px auto 0;overflow:hidden;border-radius:16px;background:#74b94d;font-family:"Fredoka","Arial Rounded MT Bold",Arial,Helvetica,sans-serif;font-variant-numeric:lining-nums;color:#3a1c0b;line-height:1.15}
 .rc.rc-img{border-radius:0;margin:0}
-/* Comprobante con el estilo de la tarjeta de Clientes */
-.rc .card2{background:none;padding:0;box-shadow:none}
-body .rc div.tkb{display:block;margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
-.rc .tkb .in{padding:6px 7px 8px}
-.rc .tkb .hd{cursor:default;padding:9px 12px}.rc .tkb .hd .hf{margin-left:auto}
-.rc .tkb .hd{white-space:normal}.rc .tkb .hd .hn{white-space:normal;overflow:visible;overflow-wrap:anywhere;line-height:1.25}.rc .tkb .hd .hf{white-space:nowrap}
-.rc .tkb .sbf{font-size:14px;padding-top:5px;padding-bottom:5px}.rc .tkb .sbd{font-size:12px}
 /* Imagen de Balance 9:16 (360×640 → 1080×1920 con scale 3) */
 .bl{position:relative;display:flex;flex-direction:column;justify-content:space-between;align-items:center;width:360px;height:640px;overflow:hidden;background-color:#3a9a2a;background-size:100% 100%;background-repeat:no-repeat;--k:1;--hw:calc(344px*var(--k));--hh:calc(var(--hw)*.28763);font-family:"Fredoka","Arial Rounded MT Bold",Arial,Helvetica,sans-serif;font-variant-numeric:lining-nums;color:#3a1c0b;line-height:1.15}
 .bl .w{display:inline-block;font:inherit;margin-right:.34em}.bl .w:last-child{margin-right:0}
@@ -2553,22 +2546,19 @@ function reciboHTML(v){
   const lAb=abonosDet(v);
   const fPago=[...lAb.map(a=>a.fecha).filter(Boolean)].sort().pop()||v.fecha;   /* fecha del último abono = cancelación */
   const contado=pag&&lAb.length<=1&&lAb.every(a=>!a.fecha||a.fecha===v.fecha);   /* pagada completa en una sola cuota el mismo día de la venta */
-  const items=itemsDe(v).map(i=>`<div class="rw"><div class="ic">${SVG.cara(true)}</div><div class="tx">${esc(nomItem(i))}<small>${peso(i.cantidad)} ${uItem(i)} × ${money(i.precio)}</small></div><div class="am">${money(Math.round((i.cantidad||0)*(i.precio||0)))}</div></div>`).join("");
+  /* Estilo original, con la Carne agrupada y sus sub-cortes debajo */
+  const items=desgloseVentas(itemsDe(v)).map(x=>`<div class="rw" style="flex-wrap:wrap"><div class="ic">${SVG.cara(true)}</div><div class="tx">${esc(x.t)}<small>${esc(x.q)}</small></div><div class="am">${money(Math.round(x.v))}</div>${x.det&&x.det.length>=2?`<div style="flex-basis:100%;padding-left:calc(47px*var(--k));font-size:calc(16px*var(--k));font-weight:600;line-height:1.35">${x.det.map(t=>`<div style="${t.startsWith("–")?"padding-left:18px":""}">${esc(t)}</div>`).join("")}</div>`:""}</div>`).join("");
   const fila=(ico,n,m,cls)=>`<div class="rw${cls?" "+cls:""}"><div class="ic">${ico}</div><div class="tx">${n}</div><div class="am">${m}</div></div>`;
-  /* Mismo estilo de la tarjeta de Clientes: encabezado verde y líneas con barra dorada */
-  const linea=(t,q,m)=>`<div class="sbf"><span class="sl"><b>• ${pal(t)}</b>${q?`<i>${pal(q)}</i>`:""}</span><span class="sv">${m}</span></div>`;
-  const lineas=desgloseVentas(itemsDe(v)).map(x=>linea(x.t,x.q,money(Math.round(x.v)))
-    +(x.det&&x.det.length>=2?x.det:[]).map(t=>`<div class="sbd">${pal(t)}</div>`).join("")).join("")
-    +((v.flete>0)?linea("Flete","",money(v.flete)):"");
-  const abonos=(!contado&&subAb)?`<div class="lg">Abonos</div>`+lAb.map(a=>linea(fCorta(a.fecha),"",money(a.valor||0))).join(""):"";
   return `<div class="rc fx"><div class="sT"></div><div class="sM"></div><div class="sB"></div>${fechaSVG(v)}
-  <div class="card2"><div class="tkb"><div class="cd"><div class="in">
-    <div class="hd">${SVG.cara(false)}<b class="hn">${pal(v.cliente)}</b><i class="hf">${pal(fechaCortaTk(v.fechaComprobante||v.fecha))}</i></div>
-    <div class="mt"><span class="tag ${estado(v)}">${estado(v)}</span></div>
-    ${lineas}${abonos}
-    <div class="tot3"><div><span>Total</span><b>${money(v.total)}</b></div><div><span>Abonado</span><b>${money(abonado(v))}</b></div><div class="${pag?"g":"n"}"><span>Saldo</span><b>${pag?money(0)+" ✓":money(s)}</b></div></div>
-    <div class="lg">${pal("¡Gracias por su compra!")}</div>
-  </div></div></div></div></div>`;
+  <div class="card2"><div class="in">
+    <div class="cli">${SVG.persona}<span>Cliente</span><b>${esc(v.cliente)}</b></div>
+    ${items}
+    ${(v.flete>0)?fila(SVG.camion,"Flete",money(v.flete)):""}
+    ${fila(SVG.doc,"Total",money(v.total),"tot")}
+    ${contado?"":`<div class="rw abn"><div class="ic">${SVG.monedas}</div><div class="tx">Abonado</div><div class="am">${money(abonado(v))}</div>${subAb?`<div class="asl">${subAb}</div>`:""}</div>`}
+    <div class="sd${pag?" z":""}">${SVG.alcancia(col)}<div class="tx">${pal(pag?"Pagado ✓":"Saldo pendiente")}${pag?`<small>${pal(fCorta(fPago))}</small>`:""}</div><div class="am">${pag?money(v.total):money(s)}</div></div>
+    <div class="gr">${SVG.hoja}<span>¡Gracias por su compra!</span>${SVG.hoja}</div>
+  </div></div></div>`;
 }
 /* Fecha en media luna: sigue el arco de la cápsula café (coordenadas de la imagen original 941×450) */
 let arcN=0;
